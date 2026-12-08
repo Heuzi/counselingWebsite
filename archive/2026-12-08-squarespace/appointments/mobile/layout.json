@@ -1,0 +1,423 @@
+{
+  "label": "appointments",
+  "path": "/appointments",
+  "clip": {
+    "x": 742,
+    "y": 0,
+    "width": 413,
+    "height": 867
+  },
+  "embeds": [
+    {
+      "box": {
+        "height": 680,
+        "width": 362,
+        "x": 26,
+        "y": 589
+      },
+      "src": "https://app.acuityscheduling.com/schedule.php?owner=32801082&ref=sched_block&isInConfig=true&appointmentType=65509426",
+      "title": "Schedule Appointment",
+      "type": "iframe"
+    }
+  ],
+  "fields": [],
+  "footerText": "诧寂の道心理诊所 Ephemeral Paths Therapy\n\n地址/LOCATION\n\nVirtual Offices in Mainland China \n\n& Alabama, U.S.A\n\n联系方式/CONTACT\n\n微信/WeChat： ephemeralpsy\n\n邮箱/email：kdeng@berry.edu",
+  "headerText": "SKIP TO CONTENT\nOpen Menu",
+  "height": 2048,
+  "images": [
+    {
+      "box": {
+        "height": 0,
+        "width": 0,
+        "x": 0,
+        "y": 0
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+      "fit": "fill",
+      "height": null,
+      "name": "诧寂の道心理诊所 Ephemeral Paths Therapy",
+      "position": "50% 50%",
+      "url": "//images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+      "width": null,
+      "archiveFile": "assets/practice-logo.jpg"
+    },
+    {
+      "box": {
+        "height": 146,
+        "width": 150,
+        "x": 26,
+        "y": 26
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+      "fit": "fill",
+      "height": null,
+      "name": "诧寂の道心理诊所 Ephemeral Paths Therapy",
+      "position": "50% 50%",
+      "url": "//images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+      "width": null,
+      "archiveFile": "assets/practice-logo.jpg"
+    },
+    {
+      "box": {
+        "height": 1523,
+        "width": 413,
+        "x": 0,
+        "y": 0
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720324106504-WGYR7X9PF8FFTDHD22X5/image-asset.jpeg?format=2500w",
+      "fit": "cover",
+      "height": "2500",
+      "name": "",
+      "position": "50% 50%",
+      "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720324106504-WGYR7X9PF8FFTDHD22X5/image-asset.jpeg",
+      "width": "1875",
+      "archiveFile": "assets/appointments-01-image-asset.jpg"
+    }
+  ],
+  "links": [
+    {
+      "href": "#page",
+      "text": "SKIP TO CONTENT"
+    },
+    {
+      "href": "/home",
+      "text": "Home"
+    },
+    {
+      "href": "/",
+      "text": "About"
+    },
+    {
+      "href": "/services",
+      "text": "Services"
+    },
+    {
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "href": "/",
+      "text": "诧寂の道心理诊所 Ephemeral Paths Therapy"
+    },
+    {
+      "href": "/contact",
+      "text": "马上预约"
+    },
+    {
+      "href": "/home",
+      "text": "Home"
+    },
+    {
+      "href": "/",
+      "text": "About"
+    },
+    {
+      "href": "/services",
+      "text": "Services"
+    },
+    {
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "href": "/",
+      "text": "诧寂の道心理诊所 Ephemeral Paths Therapy"
+    },
+    {
+      "href": "/contact",
+      "text": "马上预约"
+    },
+    {
+      "href": "/home",
+      "text": ""
+    },
+    {
+      "href": "/",
+      "text": ""
+    },
+    {
+      "href": "/services",
+      "text": ""
+    },
+    {
+      "href": "/contact",
+      "text": ""
+    },
+    {
+      "href": "/contact",
+      "text": ""
+    }
+  ],
+  "mainText": "预约心理咨询\n\nWelcome, dear visitors, to our sanctuary of healing and growth. Allow me to guide you on your journey towards a brighter tomorrow.",
+  "sections": [
+    {
+      "area": "main",
+      "blocks": [
+        {
+          "box": {
+            "height": 94,
+            "width": 362,
+            "x": 26,
+            "y": 267
+          },
+          "text": "预约心理咨询",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 206,
+            "width": 362,
+            "x": 26,
+            "y": 372
+          },
+          "text": "Welcome, dear visitors, to our sanctuary of healing and growth. Allow me to guide you on your journey towards a brighter tomorrow.",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 934,
+            "width": 362,
+            "x": 26,
+            "y": 589
+          },
+          "text": "",
+          "type": "sqs-block website-component-block sqs-block-website-component"
+        }
+      ],
+      "box": {
+        "height": 1523,
+        "width": 413,
+        "x": 0,
+        "y": 0
+      },
+      "classes": "page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle has-background light",
+      "runs": [
+        {
+          "box": {
+            "height": 54,
+            "width": 362,
+            "x": 26,
+            "y": 267
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "54.0913px",
+            "size": "52.414px",
+            "textAlign": "start",
+            "weight": "500"
+          },
+          "tag": "h1",
+          "text": "预约心理咨询"
+        },
+        {
+          "box": {
+            "height": 116,
+            "width": 362,
+            "x": 26,
+            "y": 372
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "Welcome, dear visitors, to our sanctuary of healing and growth. Allow me to guide you on your journey towards a brighter tomorrow."
+        }
+      ],
+      "text": "预约心理咨询\n\nWelcome, dear visitors, to our sanctuary of healing and growth. Allow me to guide you on your journey towards a brighter tomorrow.",
+      "theme": "light"
+    },
+    {
+      "area": "footer",
+      "blocks": [
+        {
+          "box": {
+            "height": 122,
+            "width": 362,
+            "x": 26,
+            "y": 1558
+          },
+          "text": "诧寂の道心理诊所 Ephemeral Paths Therapy",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 129,
+            "width": 362,
+            "x": 26,
+            "y": 1726
+          },
+          "text": "地址/LOCATION\n\nVirtual Offices in Mainland China \n\n& Alabama, U.S.A",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 129,
+            "width": 362,
+            "x": 26,
+            "y": 1866
+          },
+          "text": "联系方式/CONTACT\n\n微信/WeChat： ephemeralpsy\n\n邮箱/email：kdeng@berry.edu",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        }
+      ],
+      "box": {
+        "height": 507,
+        "width": 413,
+        "x": 0,
+        "y": 1523
+      },
+      "classes": "page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle light",
+      "runs": [
+        {
+          "box": {
+            "height": 122,
+            "width": 362,
+            "x": 26,
+            "y": 1558
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "40.636px",
+            "size": "36.808px",
+            "textAlign": "center",
+            "weight": "500"
+          },
+          "tag": "h2",
+          "text": "诧寂の道心理诊所 Ephemeral Paths Therapy"
+        },
+        {
+          "box": {
+            "height": 26,
+            "width": 362,
+            "x": 26,
+            "y": 1726
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "25.6px",
+            "size": "16px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "地址/LOCATION"
+        },
+        {
+          "box": {
+            "height": 34,
+            "width": 362,
+            "x": 26,
+            "y": 1767
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "33.9232px",
+            "size": "21.202px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "Virtual Offices in Mainland China "
+        },
+        {
+          "box": {
+            "height": 34,
+            "width": 362,
+            "x": 26,
+            "y": 1817
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "33.9232px",
+            "size": "21.202px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "& Alabama, U.S.A"
+        },
+        {
+          "box": {
+            "height": 26,
+            "width": 362,
+            "x": 26,
+            "y": 1866
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "25.6px",
+            "size": "16px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "联系方式/CONTACT"
+        },
+        {
+          "box": {
+            "height": 34,
+            "width": 362,
+            "x": 26,
+            "y": 1907
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "33.9232px",
+            "size": "21.202px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "微信/WeChat： ephemeralpsy"
+        },
+        {
+          "box": {
+            "height": 34,
+            "width": 362,
+            "x": 26,
+            "y": 1957
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "33.9232px",
+            "size": "21.202px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "邮箱/email：kdeng@berry.edu"
+        }
+      ],
+      "text": "诧寂の道心理诊所 Ephemeral Paths Therapy\n\n地址/LOCATION\n\nVirtual Offices in Mainland China \n\n& Alabama, U.S.A\n\n联系方式/CONTACT\n\n微信/WeChat： ephemeralpsy\n\n邮箱/email：kdeng@berry.edu",
+      "theme": "light"
+    }
+  ],
+  "title": "Appointments — 诧寂の道心理诊所 Ephemeral Paths Therapy",
+  "viewport": [
+    413,
+    867
+  ],
+  "captureDate": "2026-12-08"
+}

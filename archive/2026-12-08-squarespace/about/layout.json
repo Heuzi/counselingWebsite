@@ -1,0 +1,989 @@
+{
+  "label": "About",
+  "frameURL": "https://star-blue-p26x.squarespace.com/",
+  "embeds": [],
+  "fields": [],
+  "footerText": "诧寂の道心理诊所 Ephemeral Paths Therapy\n\n地址/LOCATION\n\nVirtual Offices in Mainland China \n\n& Alabama, U.S.A\n\n联系方式/CONTACT\n\n微信/WeChat： ephemeralpsy\n\n邮箱/email：kdeng@berry.edu",
+  "headerText": "SKIP TO CONTENT\nHome\nAbout\nServices\nContact\n马上预约",
+  "height": 4161,
+  "images": [
+    {
+      "box": {
+        "height": 320,
+        "width": 330,
+        "x": 785,
+        "y": 2
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+      "fit": "fill",
+      "height": null,
+      "name": "诧寂の道心理诊所 Ephemeral Paths Therapy",
+      "position": "50% 50%",
+      "url": "//images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+      "width": null,
+      "archiveFile": "assets/practice-logo.jpg"
+    },
+    {
+      "box": {
+        "height": 0,
+        "width": 0,
+        "x": 0,
+        "y": 0
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+      "fit": "fill",
+      "height": null,
+      "name": "诧寂の道心理诊所 Ephemeral Paths Therapy",
+      "position": "50% 50%",
+      "url": "//images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+      "width": null,
+      "archiveFile": "assets/practice-logo.jpg"
+    },
+    {
+      "box": {
+        "height": 636,
+        "width": 636,
+        "x": 1013,
+        "y": 719
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/5ca7f267-ba9f-47ba-9681-59016803fb11/Kuo.jpg?format=2500w",
+      "fit": "cover",
+      "height": "500",
+      "name": "",
+      "position": "50% 50%",
+      "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/5ca7f267-ba9f-47ba-9681-59016803fb11/Kuo.jpg",
+      "width": "500",
+      "archiveFile": "assets/kuo-portrait.jpg"
+    },
+    {
+      "box": {
+        "height": 1468,
+        "width": 943,
+        "x": 0,
+        "y": 1710
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720256266245-QVQ9N0RFMZX7K7JVHUHP/image-asset.jpeg?format=2500w",
+      "fit": "cover",
+      "height": "2500",
+      "name": "",
+      "position": "50% 50%",
+      "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720256266245-QVQ9N0RFMZX7K7JVHUHP/image-asset.jpeg",
+      "width": "1667",
+      "archiveFile": "assets/about-02-image-asset.jpg"
+    },
+    {
+      "box": {
+        "height": 400,
+        "width": 400,
+        "x": 1130,
+        "y": 1998
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720257085634-G53MIQNUI9XCRVH31ZEX/image-asset.jpeg?format=2500w",
+      "fit": "cover",
+      "height": "2500",
+      "name": "",
+      "position": "50% 50%",
+      "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720257085634-G53MIQNUI9XCRVH31ZEX/image-asset.jpeg",
+      "width": "1671",
+      "archiveFile": "assets/about-03-image-asset.jpg"
+    },
+    {
+      "box": {
+        "height": 564,
+        "width": 1897,
+        "x": 0,
+        "y": 3178
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720257490800-5F3DIHLGK45HHV5YZNB6/image-asset.jpeg?format=2500w",
+      "fit": "cover",
+      "height": "1667",
+      "name": "",
+      "position": "50% 50%",
+      "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720257490800-5F3DIHLGK45HHV5YZNB6/image-asset.jpeg",
+      "width": "2500",
+      "archiveFile": "assets/about-04-image-asset.jpg"
+    }
+  ],
+  "links": [
+    {
+      "href": "#page",
+      "text": "SKIP TO CONTENT"
+    },
+    {
+      "href": "/home",
+      "text": "Home"
+    },
+    {
+      "href": "/",
+      "text": "About"
+    },
+    {
+      "href": "/services",
+      "text": "Services"
+    },
+    {
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "href": "/",
+      "text": "诧寂の道心理诊所 Ephemeral Paths Therapy"
+    },
+    {
+      "href": "/contact",
+      "text": "马上预约"
+    },
+    {
+      "href": "/home",
+      "text": "Home"
+    },
+    {
+      "href": "/",
+      "text": "About"
+    },
+    {
+      "href": "/services",
+      "text": "Services"
+    },
+    {
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "href": "/",
+      "text": "诧寂の道心理诊所 Ephemeral Paths Therapy"
+    },
+    {
+      "href": "/contact",
+      "text": "马上预约"
+    },
+    {
+      "href": "/home",
+      "text": ""
+    },
+    {
+      "href": "/",
+      "text": ""
+    },
+    {
+      "href": "/services",
+      "text": ""
+    },
+    {
+      "href": "/contact",
+      "text": ""
+    },
+    {
+      "href": "/contact",
+      "text": ""
+    },
+    {
+      "href": "/services",
+      "text": "提供的服务"
+    }
+  ],
+  "mainText": "The ephemeral rustic, the ever-lasting peaceful\n转瞬即逝的诧寂，恒久留存的平和  \n\n你好，我是邓阔博士，是美国阿拉巴马州的持执照咨询心理学家，提供中文和英文的心理咨询服务，并在乔治亚州一所大学任职心理学系的助理教授。\n\n关于我：\n\n我在中国大陆度过至关重要的童年和青春期，于17岁赴美，本科毕业于美国俄亥俄州伍斯特大学心理学系。随后进入美国印第安纳州的印第安纳大学深造，并在美国犹他州的杨百翰大学完成全职临床实习，最终取得了咨询心理学的博士学位。博士毕业后，我来到乔治亚州的贝里学院/Berry College担任心理学系的助理教授一职，并在本地的大学心理咨询中心进行临床博士后的工作；同年，获得了阿拉巴马州的心理学家执照。个人生活方面，我热衷于学习各种语言，酷爱国际旅行和音乐，并曾在法国、摩洛哥、泰国、斯里兰卡和缅甸生活和进行志愿服务。 \n\n关于我的临床背景：\n\n在过去八年的临床工作中，我曾在以下这些工作地点受训：包括面向大学生的美国大学心理咨询中心，面向社会人士的社区门诊和私人执业。我也曾担任印第安纳大学咨询心理学旗下培训诊所的临床主管，在为期2年的时间里，为同窗提供临床督导和培训的工作。 \n\n在临床方面，我热衷于融合东西方文化的思维理念，使用的理论包括但不限于接受与承诺疗法（ACT）、辩证行为疗法（DBT）、慈悲关注疗法（Compassion focused Therapy) 以及正念疗法 (Mindfulness based Therapy)。同时，我致力于为历史上被边缘化的群体和背景多样的来访提供心理服务，特别是亚裔/亚裔美国人和太平洋岛民、国际学生、LGBTQ+群体和有色人种。\n\n学术上，我的研究领域包括自杀方法/自杀遗书、积极心理学（比如正念和冥想，感恩理论）以及跨文化心理健康。同时教授心理咨询相关课程，比如心理咨询理论入门，多文化概述，积极心理学。\n\n \n\n该如何打扫满是落叶的庭院呢？\n\n首先，用扫帚把地清理得一干二净。然后，摇晃其中一棵树，好让少许树叶掉落。\n\n这，便是诧寂。\n\n关于我的疗愈哲学： \n\n在我的疗愈哲学中，至关重要的一环是学会拥抱“质朴自我/诧寂自我”，以发觉本心的力量，促进心理的治愈和个人的成长。\n\n自我中的诧寂代表了我们最真实、未加修饰的本性，不受社会期望和现代责任的负累。通过与这种质朴的自我建立联系，我们可以触及一种更简单、更真实的存在方式，就像质朴美学所珍爱的那些返璞归真的物件一样。这个理念与中式禅宗的哲学相契合，在不完美中发现美，在无常中发现价值。\n\n在心理治疗中，拥抱侘寂意味着认识并欣赏我们生活的世界和自我的存在中的不完美和短暂性。这涉及到剥开我们在社会竞争中光鲜外表的层层包裹，揭示出内在真实的情感和经历。拥抱质朴自我和侘寂的原则，使我们在脆弱中找到力量，在不完美中发现美丽，在简单中获得韧性。通过这一过程，来访者可以实现更深层次的自我觉察，更好的情绪平衡，以及更深刻的意义和平和；如同一艘驳船启航，在风浪中，体会到随时可以下锚的稳定感。\n\n欢迎来到诧寂の道心理诊所  Ephemeral Paths Therapy\n提供的服务",
+  "sections": [
+    {
+      "area": "main",
+      "blocks": [
+        {
+          "box": {
+            "height": 194,
+            "width": 694,
+            "x": 249,
+            "y": 365
+          },
+          "text": "The ephemeral rustic, the ever-lasting peaceful\n转瞬即逝的诧寂，恒久留存的平和  ",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block sqs-background-enabled"
+        },
+        {
+          "box": {
+            "height": 1099,
+            "width": 694,
+            "x": 249,
+            "y": 611
+          },
+          "text": "你好，我是邓阔博士，是美国阿拉巴马州的持执照咨询心理学家，提供中文和英文的心理咨询服务，并在乔治亚州一所大学任职心理学系的助理教授。\n\n关于我：\n\n我在中国大陆度过至关重要的童年和青春期，于17岁赴美，本科毕业于美国俄亥俄州伍斯特大学心理学系。随后进入美国印第安纳州的印第安纳大学深造，并在美国犹他州的杨百翰大学完成全职临床实习，最终取得了咨询心理学的博士学位。博士毕业后，我来到乔治亚州的贝里学院/Berry College担任心理学系的助理教授一职，并在本地的大学心理咨询中心进行临床博士后的工作；同年，获得了阿拉巴马州的心理学家执照。个人生活方面，我热衷于学习各种语言，酷爱国际旅行和音乐，并曾在法国、摩洛哥、泰国、斯里兰卡和缅甸生活和进行志愿服务。 \n\n关于我的临床背景：\n\n在过去八年的临床工作中，我曾在以下这些工作地点受训：包括面向大学生的美国大学心理咨询中心，面向社会人士的社区门诊和私人执业。我也曾担任印第安纳大学咨询心理学旗下培训诊所的临床主管，在为期2年的时间里，为同窗提供临床督导和培训的工作。 \n\n在临床方面，我热衷于融合东西方文化的思维理念，使用的理论包括但不限于接受与承诺疗法（ACT）、辩证行为疗法（DBT）、慈悲关注疗法（Compassion focused Therapy) 以及正念疗法 (Mindfulness based Therapy)。同时，我致力于为历史上被边缘化的群体和背景多样的来访提供心理服务，特别是亚裔/亚裔美国人和太平洋岛民、国际学生、LGBTQ+群体和有色人种。\n\n学术上，我的研究领域包括自杀方法/自杀遗书、积极心理学（比如正念和冥想，感恩理论）以及跨文化心理健康。同时教授心理咨询相关课程，比如心理咨询理论入门，多文化概述，积极心理学。\n\n ",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 852,
+            "width": 636,
+            "x": 1013,
+            "y": 611
+          },
+          "text": "",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-image image-block"
+        }
+      ],
+      "box": {
+        "height": 1710,
+        "width": 1897,
+        "x": 0,
+        "y": 0
+      },
+      "classes": "page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle light",
+      "runs": [
+        {
+          "box": {
+            "height": 27,
+            "width": 611,
+            "x": 290,
+            "y": 425
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "26.7px",
+            "size": "26.7px",
+            "textAlign": "start",
+            "weight": "500"
+          },
+          "tag": "h3",
+          "text": "The ephemeral rustic, the ever-lasting peaceful"
+        },
+        {
+          "box": {
+            "height": 40,
+            "width": 611,
+            "x": 290,
+            "y": 457
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "39.5px",
+            "size": "39.5px",
+            "textAlign": "start",
+            "weight": "500"
+          },
+          "tag": "h2",
+          "text": "转瞬即逝的诧寂，恒久留存的平和  "
+        },
+        {
+          "box": {
+            "height": 117,
+            "width": 694,
+            "x": 249,
+            "y": 611
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "39.04px",
+            "size": "24.4px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "你好，我是邓阔博士，是美国阿拉巴马州的持执照咨询心理学家，提供中文和英文的心理咨询服务，并在乔治亚州一所大学任职心理学系的助理教授。"
+        },
+        {
+          "box": {
+            "height": 31,
+            "width": 694,
+            "x": 249,
+            "y": 745
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "30.976px",
+            "size": "19.36px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "关于我："
+        },
+        {
+          "box": {
+            "height": 248,
+            "width": 694,
+            "x": 249,
+            "y": 792
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "30.976px",
+            "size": "19.36px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "我在中国大陆度过至关重要的童年和青春期，于17岁赴美，本科毕业于美国俄亥俄州伍斯特大学心理学系。随后进入美国印第安纳州的印第安纳大学深造，并在美国犹他州的杨百翰大学完成全职临床实习，最终取得了咨询心理学的博士学位。博士毕业后，我来到乔治亚州的贝里学院/Berry College担任心理学系的助理教授一职，并在本地的大学心理咨询中心进行临床博士后的工作；同年，获得了阿拉巴马州的心理学家执照。个人生活方面，我热衷于学习各种语言，酷爱国际旅行和音乐，并曾在法国、摩洛哥、泰国、斯里兰卡和缅甸生活和进行志愿服务。 "
+        },
+        {
+          "box": {
+            "height": 31,
+            "width": 694,
+            "x": 249,
+            "y": 1055
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "30.976px",
+            "size": "19.36px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "关于我的临床背景："
+        },
+        {
+          "box": {
+            "height": 124,
+            "width": 694,
+            "x": 249,
+            "y": 1102
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "30.976px",
+            "size": "19.36px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "在过去八年的临床工作中，我曾在以下这些工作地点受训：包括面向大学生的美国大学心理咨询中心，面向社会人士的社区门诊和私人执业。我也曾担任印第安纳大学咨询心理学旗下培训诊所的临床主管，在为期2年的时间里，为同窗提供临床督导和培训的工作。 "
+        },
+        {
+          "box": {
+            "height": 155,
+            "width": 694,
+            "x": 249,
+            "y": 1242
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "30.976px",
+            "size": "19.36px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "在临床方面，我热衷于融合东西方文化的思维理念，使用的理论包括但不限于接受与承诺疗法（ACT）、辩证行为疗法（DBT）、慈悲关注疗法（Compassion focused Therapy) 以及正念疗法 (Mindfulness based Therapy)。同时，我致力于为历史上被边缘化的群体和背景多样的来访提供心理服务，特别是亚裔/亚裔美国人和太平洋岛民、国际学生、LGBTQ+群体和有色人种。"
+        },
+        {
+          "box": {
+            "height": 93,
+            "width": 694,
+            "x": 249,
+            "y": 1413
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "30.976px",
+            "size": "19.36px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "学术上，我的研究领域包括自杀方法/自杀遗书、积极心理学（比如正念和冥想，感恩理论）以及跨文化心理健康。同时教授心理咨询相关课程，比如心理咨询理论入门，多文化概述，积极心理学。"
+        }
+      ],
+      "text": "The ephemeral rustic, the ever-lasting peaceful\n转瞬即逝的诧寂，恒久留存的平和  \n\n你好，我是邓阔博士，是美国阿拉巴马州的持执照咨询心理学家，提供中文和英文的心理咨询服务，并在乔治亚州一所大学任职心理学系的助理教授。\n\n关于我：\n\n我在中国大陆度过至关重要的童年和青春期，于17岁赴美，本科毕业于美国俄亥俄州伍斯特大学心理学系。随后进入美国印第安纳州的印第安纳大学深造，并在美国犹他州的杨百翰大学完成全职临床实习，最终取得了咨询心理学的博士学位。博士毕业后，我来到乔治亚州的贝里学院/Berry College担任心理学系的助理教授一职，并在本地的大学心理咨询中心进行临床博士后的工作；同年，获得了阿拉巴马州的心理学家执照。个人生活方面，我热衷于学习各种语言，酷爱国际旅行和音乐，并曾在法国、摩洛哥、泰国、斯里兰卡和缅甸生活和进行志愿服务。 \n\n关于我的临床背景：\n\n在过去八年的临床工作中，我曾在以下这些工作地点受训：包括面向大学生的美国大学心理咨询中心，面向社会人士的社区门诊和私人执业。我也曾担任印第安纳大学咨询心理学旗下培训诊所的临床主管，在为期2年的时间里，为同窗提供临床督导和培训的工作。 \n\n在临床方面，我热衷于融合东西方文化的思维理念，使用的理论包括但不限于接受与承诺疗法（ACT）、辩证行为疗法（DBT）、慈悲关注疗法（Compassion focused Therapy) 以及正念疗法 (Mindfulness based Therapy)。同时，我致力于为历史上被边缘化的群体和背景多样的来访提供心理服务，特别是亚裔/亚裔美国人和太平洋岛民、国际学生、LGBTQ+群体和有色人种。\n\n学术上，我的研究领域包括自杀方法/自杀遗书、积极心理学（比如正念和冥想，感恩理论）以及跨文化心理健康。同时教授心理咨询相关课程，比如心理咨询理论入门，多文化概述，积极心理学。\n\n ",
+      "theme": "light"
+    },
+    {
+      "area": "main",
+      "blocks": [
+        {
+          "box": {
+            "height": 1468,
+            "width": 943,
+            "x": 0,
+            "y": 1710
+          },
+          "text": "",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-image image-block"
+        },
+        {
+          "box": {
+            "height": 400,
+            "width": 400,
+            "x": 1130,
+            "y": 1998
+          },
+          "text": "",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-image image-block"
+        },
+        {
+          "box": {
+            "height": 194,
+            "width": 577,
+            "x": 1072,
+            "y": 1751
+          },
+          "text": "该如何打扫满是落叶的庭院呢？\n\n首先，用扫帚把地清理得一干二净。然后，摇晃其中一棵树，好让少许树叶掉落。\n\n这，便是诧寂。",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 688,
+            "width": 577,
+            "x": 1072,
+            "y": 2450
+          },
+          "text": "关于我的疗愈哲学： \n\n在我的疗愈哲学中，至关重要的一环是学会拥抱“质朴自我/诧寂自我”，以发觉本心的力量，促进心理的治愈和个人的成长。\n\n自我中的诧寂代表了我们最真实、未加修饰的本性，不受社会期望和现代责任的负累。通过与这种质朴的自我建立联系，我们可以触及一种更简单、更真实的存在方式，就像质朴美学所珍爱的那些返璞归真的物件一样。这个理念与中式禅宗的哲学相契合，在不完美中发现美，在无常中发现价值。\n\n在心理治疗中，拥抱侘寂意味着认识并欣赏我们生活的世界和自我的存在中的不完美和短暂性。这涉及到剥开我们在社会竞争中光鲜外表的层层包裹，揭示出内在真实的情感和经历。拥抱质朴自我和侘寂的原则，使我们在脆弱中找到力量，在不完美中发现美丽，在简单中获得韧性。通过这一过程，来访者可以实现更深层次的自我觉察，更好的情绪平衡，以及更深刻的意义和平和；如同一艘驳船启航，在风浪中，体会到随时可以下锚的稳定感。",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        }
+      ],
+      "box": {
+        "height": 1468,
+        "width": 1897,
+        "x": 0,
+        "y": 1710
+      },
+      "classes": "page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle white",
+      "runs": [
+        {
+          "box": {
+            "height": 31,
+            "width": 577,
+            "x": 1072,
+            "y": 1751
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "30.976px",
+            "size": "19.36px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "该如何打扫满是落叶的庭院呢？"
+        },
+        {
+          "box": {
+            "height": 62,
+            "width": 577,
+            "x": 1072,
+            "y": 1798
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "30.976px",
+            "size": "19.36px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "首先，用扫帚把地清理得一干二净。然后，摇晃其中一棵树，好让少许树叶掉落。"
+        },
+        {
+          "box": {
+            "height": 31,
+            "width": 577,
+            "x": 1072,
+            "y": 1876
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "30.976px",
+            "size": "19.36px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "这，便是诧寂。"
+        },
+        {
+          "box": {
+            "height": 31,
+            "width": 577,
+            "x": 1072,
+            "y": 2450
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "30.976px",
+            "size": "19.36px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "关于我的疗愈哲学： "
+        },
+        {
+          "box": {
+            "height": 62,
+            "width": 577,
+            "x": 1072,
+            "y": 2497
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "30.976px",
+            "size": "19.36px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "在我的疗愈哲学中，至关重要的一环是学会拥抱“质朴自我/诧寂自我”，以发觉本心的力量，促进心理的治愈和个人的成长。"
+        },
+        {
+          "box": {
+            "height": 155,
+            "width": 577,
+            "x": 1072,
+            "y": 2575
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "30.976px",
+            "size": "19.36px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "自我中的诧寂代表了我们最真实、未加修饰的本性，不受社会期望和现代责任的负累。通过与这种质朴的自我建立联系，我们可以触及一种更简单、更真实的存在方式，就像质朴美学所珍爱的那些返璞归真的物件一样。这个理念与中式禅宗的哲学相契合，在不完美中发现美，在无常中发现价值。"
+        },
+        {
+          "box": {
+            "height": 217,
+            "width": 577,
+            "x": 1072,
+            "y": 2745
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "30.976px",
+            "size": "19.36px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "在心理治疗中，拥抱侘寂意味着认识并欣赏我们生活的世界和自我的存在中的不完美和短暂性。这涉及到剥开我们在社会竞争中光鲜外表的层层包裹，揭示出内在真实的情感和经历。拥抱质朴自我和侘寂的原则，使我们在脆弱中找到力量，在不完美中发现美丽，在简单中获得韧性。通过这一过程，来访者可以实现更深层次的自我觉察，更好的情绪平衡，以及更深刻的意义和平和；如同一艘驳船启航，在风浪中，体会到随时可以下锚的稳定感。"
+        }
+      ],
+      "text": "该如何打扫满是落叶的庭院呢？\n\n首先，用扫帚把地清理得一干二净。然后，摇晃其中一棵树，好让少许树叶掉落。\n\n这，便是诧寂。\n\n关于我的疗愈哲学： \n\n在我的疗愈哲学中，至关重要的一环是学会拥抱“质朴自我/诧寂自我”，以发觉本心的力量，促进心理的治愈和个人的成长。\n\n自我中的诧寂代表了我们最真实、未加修饰的本性，不受社会期望和现代责任的负累。通过与这种质朴的自我建立联系，我们可以触及一种更简单、更真实的存在方式，就像质朴美学所珍爱的那些返璞归真的物件一样。这个理念与中式禅宗的哲学相契合，在不完美中发现美，在无常中发现价值。\n\n在心理治疗中，拥抱侘寂意味着认识并欣赏我们生活的世界和自我的存在中的不完美和短暂性。这涉及到剥开我们在社会竞争中光鲜外表的层层包裹，揭示出内在真实的情感和经历。拥抱质朴自我和侘寂的原则，使我们在脆弱中找到力量，在不完美中发现美丽，在简单中获得韧性。通过这一过程，来访者可以实现更深层次的自我觉察，更好的情绪平衡，以及更深刻的意义和平和；如同一艘驳船启航，在风浪中，体会到随时可以下锚的稳定感。",
+      "theme": "white"
+    },
+    {
+      "area": "main",
+      "blocks": [
+        {
+          "box": {
+            "height": 236,
+            "width": 1400,
+            "x": 249,
+            "y": 3302
+          },
+          "text": "欢迎来到诧寂の道心理诊所  Ephemeral Paths Therapy",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 112,
+            "width": 812,
+            "x": 543,
+            "y": 3589
+          },
+          "text": "提供的服务",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-button button-block"
+        }
+      ],
+      "box": {
+        "height": 564,
+        "width": 1897,
+        "x": 0,
+        "y": 3178
+      },
+      "classes": "page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle has-background dark",
+      "runs": [
+        {
+          "box": {
+            "height": 154,
+            "width": 1400,
+            "x": 249,
+            "y": 3342
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(250, 250, 250)",
+            "font": "gopher",
+            "lineHeight": "77.1936px",
+            "size": "74.8px",
+            "textAlign": "center",
+            "weight": "500"
+          },
+          "tag": "h1",
+          "text": "欢迎来到诧寂の道心理诊所  Ephemeral Paths Therapy"
+        }
+      ],
+      "text": "欢迎来到诧寂の道心理诊所  Ephemeral Paths Therapy\n提供的服务",
+      "theme": "dark"
+    },
+    {
+      "area": "footer",
+      "blocks": [
+        {
+          "box": {
+            "height": 71,
+            "width": 1400,
+            "x": 249,
+            "y": 3825
+          },
+          "text": "诧寂の道心理诊所 Ephemeral Paths Therapy",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 153,
+            "width": 694,
+            "x": 249,
+            "y": 3948
+          },
+          "text": "地址/LOCATION\n\nVirtual Offices in Mainland China \n\n& Alabama, U.S.A",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 153,
+            "width": 694,
+            "x": 954,
+            "y": 3948
+          },
+          "text": "联系方式/CONTACT\n\n微信/WeChat： ephemeralpsy\n\n邮箱/email：kdeng@berry.edu",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        }
+      ],
+      "box": {
+        "height": 400,
+        "width": 1897,
+        "x": 0,
+        "y": 3743
+      },
+      "classes": "page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle light",
+      "runs": [
+        {
+          "box": {
+            "height": 55,
+            "width": 1400,
+            "x": 249,
+            "y": 3833
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "54.7584px",
+            "size": "49.6px",
+            "textAlign": "center",
+            "weight": "500"
+          },
+          "tag": "h2",
+          "text": "诧寂の道心理诊所 Ephemeral Paths Therapy"
+        },
+        {
+          "box": {
+            "height": 26,
+            "width": 694,
+            "x": 249,
+            "y": 3948
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "25.6px",
+            "size": "16px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "地址/LOCATION"
+        },
+        {
+          "box": {
+            "height": 39,
+            "width": 694,
+            "x": 249,
+            "y": 3990
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "39.04px",
+            "size": "24.4px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "Virtual Offices in Mainland China "
+        },
+        {
+          "box": {
+            "height": 39,
+            "width": 694,
+            "x": 249,
+            "y": 4045
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "39.04px",
+            "size": "24.4px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "& Alabama, U.S.A"
+        },
+        {
+          "box": {
+            "height": 26,
+            "width": 694,
+            "x": 954,
+            "y": 3948
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "25.6px",
+            "size": "16px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "联系方式/CONTACT"
+        },
+        {
+          "box": {
+            "height": 39,
+            "width": 694,
+            "x": 954,
+            "y": 3990
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "39.04px",
+            "size": "24.4px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "微信/WeChat： ephemeralpsy"
+        },
+        {
+          "box": {
+            "height": 39,
+            "width": 694,
+            "x": 954,
+            "y": 4045
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "39.04px",
+            "size": "24.4px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "邮箱/email：kdeng@berry.edu"
+        }
+      ],
+      "text": "诧寂の道心理诊所 Ephemeral Paths Therapy\n\n地址/LOCATION\n\nVirtual Offices in Mainland China \n\n& Alabama, U.S.A\n\n联系方式/CONTACT\n\n微信/WeChat： ephemeralpsy\n\n邮箱/email：kdeng@berry.edu",
+      "theme": "light"
+    }
+  ],
+  "title": "诧寂の道心理诊所 Ephemeral Paths Therapy",
+  "viewport": [
+    1897,
+    867
+  ],
+  "visualDetails": {
+    "accents": [
+      "gopher | 13.7056px | rgb(255, 255, 255) | rgb(181, 156, 202)",
+      "gopher | 19.36px | rgb(0, 0, 0) | rgba(0, 0, 0, 0)",
+      "gopher | 0px | rgb(28, 28, 28) | rgba(0, 0, 0, 0)",
+      "gopher | 52.02px | rgb(0, 0, 0) | rgba(0, 0, 0, 0)",
+      "gopher | 19.2px | rgb(255, 255, 255) | rgb(181, 156, 202)",
+      "gopher | 26.7px | rgb(0, 0, 0) | rgba(0, 0, 0, 0)",
+      "gopher | 39.5px | rgb(0, 0, 0) | rgba(0, 0, 0, 0)",
+      "gopher | 24.4px | rgb(0, 0, 0) | rgba(0, 0, 0, 0)",
+      "gopher | 19.36px | rgb(181, 156, 202) | rgba(0, 0, 0, 0)",
+      "gopher | 74.8px | rgb(250, 250, 250) | rgba(0, 0, 0, 0)",
+      "gopher | 21.04px | rgb(255, 255, 255) | rgb(181, 156, 202)",
+      "gopher | 49.6px | rgb(28, 28, 28) | rgba(0, 0, 0, 0)",
+      "gopher | 16px | rgb(181, 156, 202) | rgba(0, 0, 0, 0)"
+    ],
+    "backgrounds": [],
+    "images": [
+      {
+        "alt": "诧寂の道心理诊所 Ephemeral Paths Therapy",
+        "box": {
+          "height": 320,
+          "width": 330,
+          "x": 785,
+          "y": 2
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "rendered": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+        "src": "//images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+        "archiveFile": "assets/practice-logo.jpg"
+      },
+      {
+        "alt": "诧寂の道心理诊所 Ephemeral Paths Therapy",
+        "box": {
+          "height": 0,
+          "width": 0,
+          "x": 0,
+          "y": 0
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "rendered": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+        "src": "//images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+        "archiveFile": "assets/practice-logo.jpg"
+      },
+      {
+        "alt": "",
+        "box": {
+          "height": 636,
+          "width": 636,
+          "x": 1013,
+          "y": 719
+        },
+        "fit": "cover",
+        "position": "50% 50%",
+        "rendered": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/5ca7f267-ba9f-47ba-9681-59016803fb11/Kuo.jpg?format=2500w",
+        "src": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/5ca7f267-ba9f-47ba-9681-59016803fb11/Kuo.jpg",
+        "archiveFile": "assets/kuo-portrait.jpg"
+      },
+      {
+        "alt": "",
+        "box": {
+          "height": 1468,
+          "width": 943,
+          "x": 0,
+          "y": 1710
+        },
+        "fit": "cover",
+        "position": "50% 50%",
+        "rendered": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720256266245-QVQ9N0RFMZX7K7JVHUHP/image-asset.jpeg?format=2500w",
+        "src": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720256266245-QVQ9N0RFMZX7K7JVHUHP/image-asset.jpeg",
+        "archiveFile": "assets/about-02-image-asset.jpg"
+      },
+      {
+        "alt": "",
+        "box": {
+          "height": 400,
+          "width": 400,
+          "x": 1130,
+          "y": 1998
+        },
+        "fit": "cover",
+        "position": "50% 50%",
+        "rendered": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720257085634-G53MIQNUI9XCRVH31ZEX/image-asset.jpeg?format=2500w",
+        "src": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720257085634-G53MIQNUI9XCRVH31ZEX/image-asset.jpeg",
+        "archiveFile": "assets/about-03-image-asset.jpg"
+      },
+      {
+        "alt": "",
+        "box": {
+          "height": 564,
+          "width": 1897,
+          "x": 0,
+          "y": 3178
+        },
+        "fit": "cover",
+        "position": "50% 50%",
+        "rendered": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720257490800-5F3DIHLGK45HHV5YZNB6/image-asset.jpeg?format=2500w",
+        "src": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720257490800-5F3DIHLGK45HHV5YZNB6/image-asset.jpeg",
+        "archiveFile": "assets/about-04-image-asset.jpg"
+      }
+    ]
+  },
+  "path": "/",
+  "richTextSections": [
+    {
+      "area": "main",
+      "blocks": [
+        {
+          "html": "<h3 style=\"white-space:pre-wrap;\"><span class=\"sqsrte-text-color--accent\">The ephemeral rustic, the ever-lasting peaceful</span></h3>\n<h2 style=\"white-space:pre-wrap;\"><span class=\"sqsrte-text-color--accent\">转瞬即逝的诧寂，恒久留存的平和  </span></h2>"
+        },
+        {
+          "html": "<p class=\"sqsrte-large\" style=\"white-space:pre-wrap;\"><strong>你好，我是邓阔博士，是美国阿拉巴马州的持执照咨询心理学家，提供中文和英文的心理咨询服务，并在乔治亚州一所大学任职心理学系的助理教授。</strong></p>\n<p style=\"white-space:pre-wrap;\"><span class=\"sqsrte-text-color--accent\"><strong>关于我：</strong></span></p>\n<p style=\"white-space:pre-wrap;\">我在中国大陆度过至关重要的童年和青春期，于17岁赴美，本科毕业于美国俄亥俄州伍斯特大学心理学系。随后进入美国印第安纳州的印第安纳大学深造，并在美国犹他州的杨百翰大学完成全职临床实习，最终取得了咨询心理学的博士学位。博士毕业后，我来到乔治亚州的贝里学院/Berry College担任心理学系的助理教授一职，并在本地的大学心理咨询中心进行临床博士后的工作；同年，获得了阿拉巴马州的心理学家执照。个人生活方面，我热衷于学习各种语言，酷爱国际旅行和音乐，并曾在法国、摩洛哥、泰国、斯里兰卡和缅甸生活和进行志愿服务。 </p>\n<p style=\"white-space:pre-wrap;\"><span class=\"sqsrte-text-color--accent\"><strong>关于我的临床背景：</strong></span></p>\n<p style=\"white-space:pre-wrap;\">在过去八年的临床工作中，我曾在以下这些工作地点受训：包括面向大学生的美国大学心理咨询中心，面向社会人士的社区门诊和私人执业。我也曾担任印第安纳大学咨询心理学旗下培训诊所的临床主管，在为期2年的时间里，为同窗提供临床督导和培训的工作。 </p>\n<p style=\"white-space:pre-wrap;\">在临床方面，我热衷于融合东西方文化的思维理念，使用的理论包括但不限于接受与承诺疗法（ACT）、辩证行为疗法（DBT）、慈悲关注疗法（Compassion focused Therapy) 以及正念疗法 (Mindfulness based Therapy)。同时，我致力于为历史上被边缘化的群体和背景多样的来访提供心理服务，特别是亚裔/亚裔美国人和太平洋岛民、国际学生、LGBTQ+群体和有色人种。</p>\n<p style=\"white-space:pre-wrap;\">学术上，我的研究领域包括自杀方法/自杀遗书、积极心理学（比如正念和冥想，感恩理论）以及跨文化心理健康。同时教授心理咨询相关课程，比如心理咨询理论入门，多文化概述，积极心理学。</p>\n<p style=\"white-space:pre-wrap;\"> </p>"
+        }
+      ],
+      "section": 1
+    },
+    {
+      "area": "main",
+      "blocks": [
+        {
+          "html": "<p style=\"white-space:pre-wrap;\"><span class=\"sqsrte-text-color--accent\"><strong>该如何打扫满是落叶的庭院呢？</strong></span></p>\n<p style=\"white-space:pre-wrap;\">首先，用扫帚把地清理得一干二净。然后，摇晃其中一棵树，好让少许树叶掉落。</p>\n<p style=\"white-space:pre-wrap;\">这，便是诧寂。</p>"
+        },
+        {
+          "html": "<p style=\"white-space:pre-wrap;\"><span class=\"sqsrte-text-color--accent\"><strong>关于我的疗愈哲学：</strong> </span></p>\n<p style=\"white-space:pre-wrap;\">在我的疗愈哲学中，至关重要的一环是学会拥抱“质朴自我/诧寂自我”，以发觉本心的力量，促进心理的治愈和个人的成长。</p>\n<p style=\"white-space:pre-wrap;\">自我中的诧寂代表了我们最真实、未加修饰的本性，不受社会期望和现代责任的负累。通过与这种质朴的自我建立联系，我们可以触及一种更简单、更真实的存在方式，就像质朴美学所珍爱的那些返璞归真的物件一样。这个理念与中式禅宗的哲学相契合，在不完美中发现美，在无常中发现价值。</p>\n<p style=\"white-space:pre-wrap;\">在心理治疗中，拥抱侘寂意味着认识并欣赏我们生活的世界和自我的存在中的不完美和短暂性。这涉及到剥开我们在社会竞争中光鲜外表的层层包裹，揭示出内在真实的情感和经历。拥抱质朴自我和侘寂的原则，使我们在脆弱中找到力量，在不完美中发现美丽，在简单中获得韧性。通过这一过程，来访者可以实现更深层次的自我觉察，更好的情绪平衡，以及更深刻的意义和平和；如同一艘驳船启航，在风浪中，体会到随时可以下锚的稳定感。</p>\n<p style=\"white-space:pre-wrap;\"></p>"
+        }
+      ],
+      "section": 2
+    },
+    {
+      "area": "main",
+      "blocks": [
+        {
+          "html": "<h1 style=\"text-align:center;white-space:pre-wrap;\">欢迎来到诧寂の道心理诊所  Ephemeral Paths Therapy</h1>"
+        }
+      ],
+      "section": 3
+    },
+    {
+      "area": "footer",
+      "blocks": [
+        {
+          "html": "<h2 style=\"text-align:center;white-space:pre-wrap;\">诧寂の道心理诊所 Ephemeral Paths Therapy</h2>"
+        },
+        {
+          "html": "<p class=\"sqsrte-small\" style=\"text-align:center;white-space:pre-wrap;\"><span class=\"sqsrte-text-color--accent\"><strong>地址/LOCATION</strong></span></p>\n<p class=\"sqsrte-large\" style=\"text-align:center;white-space:pre-wrap;\">Virtual Offices in Mainland China </p>\n<p class=\"sqsrte-large\" style=\"text-align:center;white-space:pre-wrap;\">&amp; Alabama, U.S.A</p>"
+        },
+        {
+          "html": "<p class=\"sqsrte-small\" style=\"text-align:center;white-space:pre-wrap;\"><span class=\"sqsrte-text-color--accent\"><strong>联系方式/CONTACT</strong></span></p>\n<p class=\"sqsrte-large\" style=\"text-align:center;white-space:pre-wrap;\">微信/WeChat： ephemeralpsy</p>\n<p class=\"sqsrte-large\" style=\"text-align:center;white-space:pre-wrap;\">邮箱/email：kdeng@berry.edu</p>"
+        }
+      ],
+      "section": 4
+    }
+  ],
+  "captureDate": "2026-12-08"
+}

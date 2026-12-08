@@ -1,0 +1,32 @@
+heading "Main Navigation" [level=2]
+  - button "Add a new page to the \"Main Navigation\" group"
+  - button "Collapse the \"Main Navigation\" group":
+  - button "Home Page settings Home Delete page Home":
+    - paragraph: Home
+    - list:
+      - button "Page settings Home":
+    - button "Delete page Home":
+  - button "About Page settings About Delete page About":
+    - paragraph: About
+    - list:
+      - button "Page settings About":
+    - button "Delete page About":
+  - button "Services Page settings Services Delete page Services":
+    - paragraph: Services
+    - list:
+      - button "Page settings Services":
+    - button "Delete page Services":
+  - button "Contact Page settings Contact Delete page Contact":
+    - paragraph: Contact
+    - list:
+      - button "Page settings Contact":
+    - button "Delete page Contact":
+  - heading "Not Linked" [level=2]
+  - button "Add a new page to the \"Not Linked\" navigation group"
+  - button "Collapse the \"Not Linked\" navigation group":
+  - button "Appointments Page settings Appointments Delete page Appointments":
+    - paragraph: Appointments
+    - list:
+      - button "Page settings Appointments":
+    - button "Delete page Appointments":
+

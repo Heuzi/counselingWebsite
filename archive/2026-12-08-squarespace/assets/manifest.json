@@ -1,0 +1,227 @@
+[
+  {
+    "file": "practice-logo.jpg",
+    "original": "Simple version-07-03-24.jpg",
+    "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+    "pages": [
+      "home",
+      "about",
+      "services",
+      "contact",
+      "appointments"
+    ],
+    "bytes": 116702,
+    "sha256": "8bdb28878fc9175ff001037efd317b16243b31c263b96e7019620d632c3483a9",
+    "width": 1500,
+    "height": 1456,
+    "description": "Practice logo"
+  },
+  {
+    "file": "home-02-image-asset.jpg",
+    "original": "image-asset.jpeg",
+    "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720353780422-5X711CUV6WNDY2MNW5Z7/image-asset.jpeg",
+    "pages": [
+      "home"
+    ],
+    "bytes": 432729,
+    "sha256": "4f80ec9a9ad07143d2cc731eda351d450701a30f4b2b0762cad79c606dd5b5d4",
+    "width": 2500,
+    "height": 1669,
+    "description": "Stone terrace overlooking the sea"
+  },
+  {
+    "file": "home-03-chair.jpg",
+    "original": "Chair .jpg",
+    "url": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/7dea3a66-4829-422f-8bdb-230a7ca603a8/Chair+.jpg",
+    "pages": [
+      "home"
+    ],
+    "bytes": 295827,
+    "sha256": "c2d393547efd4a335c20405de0c220fa9a4e03a39efd07a7a345f8244ef14237",
+    "width": 2500,
+    "height": 1406,
+    "description": "Upholstered chair"
+  },
+  {
+    "file": "home-04-sleek-objects-2.jpg",
+    "original": "Sleek Objects 2.jpg",
+    "url": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/a5f53f79-f8ad-4ad3-941a-d9fcf0df2394/Sleek+Objects+2.jpg",
+    "pages": [
+      "home"
+    ],
+    "bytes": 120465,
+    "sha256": "13656723412051cd468c20174f558f2986e42218c1363545e0a5554b5e19f30a",
+    "width": 1838,
+    "height": 1379,
+    "description": "Spheres on dark plinths"
+  },
+  {
+    "file": "home-05-light-objects-1.jpg",
+    "original": "Light Objects 1.jpg",
+    "url": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/dd4048c8-95bb-43a9-b6fa-a8fe0d1c9ece/Light+Objects+1.jpg",
+    "pages": [
+      "home"
+    ],
+    "bytes": 198380,
+    "sha256": "a6578c21d67045ddbc2262989c48727ff561ad46e5cdd8dae417362f72573554",
+    "width": 2500,
+    "height": 1666,
+    "description": "Flowers and stationery on a white desk"
+  },
+  {
+    "file": "home-06-sleek-objects-1.jpg",
+    "original": "Sleek Objects 1.jpg",
+    "url": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/19116ab1-4f67-4632-851b-8f0cf510b417/Sleek+Objects+1.jpg",
+    "pages": [
+      "home"
+    ],
+    "bytes": 209640,
+    "sha256": "795626e39701778b91bbb2fd7f71eeae687d0f4c4d8dc8a46e4617eeb20c1251",
+    "width": 2500,
+    "height": 1666,
+    "description": "Sculptural objects on a dark desk"
+  },
+  {
+    "file": "kuo-portrait.jpg",
+    "original": "Kuo.jpg",
+    "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/5ca7f267-ba9f-47ba-9681-59016803fb11/Kuo.jpg",
+    "pages": [
+      "about"
+    ],
+    "bytes": 50471,
+    "sha256": "ce19fc19a3d7e99606308c47a08fe8b459a32d9cf99a11176fde1844fd4866c9",
+    "width": 500,
+    "height": 500,
+    "description": "Portrait of 邓阔博士"
+  },
+  {
+    "file": "about-02-image-asset.jpg",
+    "original": "image-asset.jpeg",
+    "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720256266245-QVQ9N0RFMZX7K7JVHUHP/image-asset.jpeg",
+    "pages": [
+      "about"
+    ],
+    "bytes": 594483,
+    "sha256": "16061a9a70a0eff48fb1ebddec8adaffa6c973606a6fea63eda0c9e60a2f5c58",
+    "width": 1667,
+    "height": 2500,
+    "description": "Mountain reflected in a forest lake"
+  },
+  {
+    "file": "about-03-image-asset.jpg",
+    "original": "image-asset.jpeg",
+    "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720257085634-G53MIQNUI9XCRVH31ZEX/image-asset.jpeg",
+    "pages": [
+      "about"
+    ],
+    "bytes": 221562,
+    "sha256": "4b713a17f774a62e6d1c563914e81e8da362a65b9db37d6597bfb3e3f0837f9b",
+    "width": 1671,
+    "height": 2500,
+    "description": "Torii gate in still water"
+  },
+  {
+    "file": "about-04-image-asset.jpg",
+    "original": "image-asset.jpeg",
+    "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720257490800-5F3DIHLGK45HHV5YZNB6/image-asset.jpeg",
+    "pages": [
+      "about"
+    ],
+    "bytes": 459664,
+    "sha256": "2737fcb2dd33f4052ab687ece6b95e5b16e316a5d4b134ae9c86cc75eedf31b6",
+    "width": 2500,
+    "height": 1667,
+    "description": "Waves on a sandy beach"
+  },
+  {
+    "file": "services-01-image-asset.jpg",
+    "original": "image-asset.jpeg",
+    "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720313436446-D3UXIC3H3XIYN9X160FV/image-asset.jpeg",
+    "pages": [
+      "services"
+    ],
+    "bytes": 414000,
+    "sha256": "1cff5774e3397933e166b075d06b4abae6ed1e13a1b23f72fd6cd02136bfa84b",
+    "width": 1667,
+    "height": 2500,
+    "description": "Campfire at dusk"
+  },
+  {
+    "file": "services-02-image-asset.jpg",
+    "original": "image-asset.jpeg",
+    "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720313777795-KDZH8V34Z0L9ENF5C8UY/image-asset.jpeg",
+    "pages": [
+      "services"
+    ],
+    "bytes": 317920,
+    "sha256": "fcb549e182aeb2255dc107ff5fd1a4574b4421665afa4208bdce247309b1cc52",
+    "width": 2500,
+    "height": 2000,
+    "description": "Conversation by video call"
+  },
+  {
+    "file": "services-03-image-asset.jpg",
+    "original": "image-asset.jpeg",
+    "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720313954187-EJGOWMMZNIYDK9ZCLAAN/image-asset.jpeg",
+    "pages": [
+      "services"
+    ],
+    "bytes": 480141,
+    "sha256": "ceeb85cbb73c844767b2dd54d5e620376fda5e62af6b1f84742c7b6889b81654",
+    "width": 1667,
+    "height": 2500,
+    "description": "Two people on a footbridge"
+  },
+  {
+    "file": "services-04-image-asset.jpg",
+    "original": "image-asset.jpeg",
+    "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720314339068-4FYO7DD2AOW2XFUCLHCB/image-asset.jpeg",
+    "pages": [
+      "services"
+    ],
+    "bytes": 318373,
+    "sha256": "c28b45613ef9e4aa4efffbbb7a20a6fc1bae8ad816a0126a6cb7e8cc1af83ff3",
+    "width": 1570,
+    "height": 2500,
+    "description": "Lighthouse"
+  },
+  {
+    "file": "services-05-image-asset.jpg",
+    "original": "image-asset.jpeg",
+    "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720314775976-8A6BMY4E96ECKP3PIQ40/image-asset.jpeg",
+    "pages": [
+      "services"
+    ],
+    "bytes": 395128,
+    "sha256": "030fce30619218d1ce25ef98584bdac8a8d57bd3d905290eb47660c53b3da71d",
+    "width": 2500,
+    "height": 1667,
+    "description": "Orange sunset"
+  },
+  {
+    "file": "contact-01-image-asset.jpg",
+    "original": "image-asset.jpeg",
+    "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720354428473-5S1L3LOGE4UXP305PJI9/image-asset.jpeg",
+    "pages": [
+      "contact"
+    ],
+    "bytes": 689655,
+    "sha256": "296cac84a76bd79e070dd333444f8757c7b216dcafe3f6178f9e522aaa756300",
+    "width": 1667,
+    "height": 2500,
+    "description": "Autumn leaves framing a lake"
+  },
+  {
+    "file": "appointments-01-image-asset.jpg",
+    "original": "image-asset.jpeg",
+    "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720324106504-WGYR7X9PF8FFTDHD22X5/image-asset.jpeg",
+    "pages": [
+      "appointments"
+    ],
+    "bytes": 483851,
+    "sha256": "edfda0061f5b58374fc7e40c5138720e38d5babbd81b81d63244fd5c46940a3d",
+    "width": 1875,
+    "height": 2500,
+    "description": "Sailing ship at sea"
+  }
+]

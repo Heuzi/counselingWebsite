@@ -1,0 +1,48 @@
+﻿- banner:
+  - link "Skip to Content":
+    - /url: "#page"
+  - navigation:
+    - link "Home":
+      - /url: /home
+    - link "About":
+      - /url: /
+    - link "Services":
+      - /url: /services
+    - link "Contact":
+      - /url: /contact
+  - link "诧寂の道心理诊所 Ephemeral Paths Therapy":
+    - /url: /
+    - img "诧寂の道心理诊所 Ephemeral Paths Therapy"
+  - link "马上预约":
+    - /url: /contact
+- main:
+  - article:
+    - heading "Welcome to Ephemeral Paths Therapy 诧寂の道心理诊所" [level=1]
+    - heading "欢迎来到我的心理疗愈空间" [level=1]:
+      - strong: 欢迎来到我的心理疗愈空间
+    - paragraph:
+      - strong: 邓阔博士，美国阿拉巴马州持执照咨询心理学家
+    - img "Placeholder"
+    - heading "让我倾听你的困境" [level=4]
+    - img "Placeholder"
+    - heading "让我提供专业建议" [level=4]
+    - img "Placeholder"
+    - heading "让我陪伴你的成长" [level=4]
+    - img "Placeholder"
+    - heading "让我帮你重塑平衡" [level=4]
+    - heading "马上预约一次15分钟的免费电话讨论吧" [level=4]:
+      - strong: 马上预约一次15分钟的免费电话讨论吧
+    - paragraph: 让我回答你的疑问，帮你了解我的心理治疗方式，看看我们的适配度。
+    - link "Book consultation":
+      - /url: /contact
+    - img "Placeholder"
+- contentinfo:
+  - heading "诧寂の道心理诊所 Ephemeral Paths Therapy" [level=2]
+  - paragraph:
+    - strong: 地址/LOCATION
+  - paragraph: Virtual Offices in Mainland China
+  - paragraph: "& Alabama, U.S.A"
+  - paragraph:
+    - strong: 联系方式/CONTACT
+  - paragraph: 微信/WeChat： ephemeralpsy
+  - paragraph: 邮箱/email：kdeng@berry.edu

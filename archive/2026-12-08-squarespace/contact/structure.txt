@@ -1,0 +1,64 @@
+﻿- banner:
+  - link "Skip to Content":
+    - /url: "#page"
+  - navigation:
+    - link "Home":
+      - /url: /home
+    - link "About":
+      - /url: /
+    - link "Services":
+      - /url: /services
+    - link "Contact":
+      - /url: /contact
+  - link "诧寂の道心理诊所 Ephemeral Paths Therapy":
+    - /url: /
+    - img "诧寂の道心理诊所 Ephemeral Paths Therapy"
+  - link "马上预约":
+    - /url: /contact
+- main:
+  - article:
+    - heading "跟我联系吧" [level=2]
+    - paragraph: 当您准备好迈出第一步时，请知道您并不孤单。欢迎分享您的故事，让我们一起走过这段旅程。请通过以下联系方式与我联系, 或添加我的工作微信：
+    - paragraph: 微信：ephemeralpsy
+    - group "姓名 请提供你的全名":
+      - generic: 姓名
+      - paragraph: 请提供你的全名
+      - text: First Name
+      - generic: (required)
+      - textbox "First Name (required)"
+      - text: Last Name
+      - generic: (required)
+      - textbox "Last Name (required)"
+    - generic: 微信号
+    - paragraph: 如果你想要使用微信，我会通过微信与你联系
+    - textbox "微信号":
+      - /placeholder: ""
+    - generic: 电子邮箱
+    - paragraph: 如果你想要使用邮箱，我会通过邮箱与你联系
+    - textbox "电子邮箱":
+      - /placeholder: ""
+    - generic: 有什么是你希望在电话讨论前告诉我的吗？
+    - generic: (required)
+    - paragraph: "注意: 请不要在信息里填写有关你的个人健康等敏感信息。"
+    - textbox "有什么是你希望在电话讨论前告诉我的吗？ (required)":
+      - /placeholder: ""
+    - generic: 请问你是从什么渠道了解到我的呢？
+    - generic: (required)
+    - combobox "请问你是从什么渠道了解到我的呢？":
+      - option "微信公众号"
+      - option "他人推荐"
+      - option "网络搜索"
+      - option "小红书"
+      - option "其他"
+    - textbox
+    - button "SEND"
+- contentinfo:
+  - heading "诧寂の道心理诊所 Ephemeral Paths Therapy" [level=2]
+  - paragraph:
+    - strong: 地址/LOCATION
+  - paragraph: Virtual Offices in Mainland China
+  - paragraph: "& Alabama, U.S.A"
+  - paragraph:
+    - strong: 联系方式/CONTACT
+  - paragraph: 微信/WeChat： ephemeralpsy
+  - paragraph: 邮箱/email：kdeng@berry.edu

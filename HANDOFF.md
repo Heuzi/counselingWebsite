@@ -1,6 +1,6 @@
 # Counseling and Psychology Research Website: Strategic Plan
 
-Last updated: November 2, 2026.
+Last updated: December 8, 2026.
 Workspace: `D:\counselingWebsite`.
 
 ## Goal and current status
@@ -8,6 +8,20 @@ Workspace: `D:\counselingWebsite`.
 Create a professional bilingual website with two equally prominent components: a counseling service and a psychology research lab involving Berry College research students. Keep initial hosting and maintenance costs as low as possible.
 
 Planning only: no website has been implemented or deployed. Review the numbered points below one at a time, recording decisions here before moving to the next point. Assistant recommendations remain proposals until the user selects them.
+
+## Original Squarespace site archive
+
+The December 8, 2026 archive preserves all five pages listed in the owner’s Squarespace Pages panel. Open the [offline index](archive/2026-12-08-squarespace/index.html) to browse the full desktop and mobile captures, original Chinese and English text, layout details, and 17 local image files. A [portable ZIP](archive/ephemeralpsy-squarespace-2026-12-08.zip) contains the same reference materials.
+
+| Original page | Path | Material to reuse |
+| --- | --- | --- |
+| Home | `/home` | Welcome, four illustrated statements, invitation to a free 15-minute phone conversation. |
+| About | `/` | Original landing page, practitioner portrait and biography, clinical background, and approach to therapy. |
+| Services | `/services` | Focus areas, three steps for starting counseling, descriptions and historical prices for three services. |
+| Contact | `/contact` | WeChat information and the blank inquiry form with its bilingual labels and choices. The original booking buttons pointed here. |
+| Appointments | `/appointments` | Unlinked page with a welcome and an Acuity embed that displayed an expired-trial notice. |
+
+Use the archive as the source for the old practice website. The new lab section needs its own content. The confirmed first release uses direct contact. Review the archived fees, credentials, service area, contact details, and crisis resources with the owner before reusing them in public copy.
 
 ## Confirmed requirements
 
@@ -29,7 +43,7 @@ Planning only: no website has been implemented or deployed. Review the numbered 
 | 2 | Site structure and navigation | Proposed |
 | 3 | Visual direction | Proposed |
 | 4 | Content and bilingual presentation | To define |
-| 5 | Technology, hosting, and costs | Phased functionality and portability confirmed; providers pending |
+| 5 | Technology, hosting, and costs | Phased functionality, portability, and Cloudflare Registrar confirmed. Transfer pending. |
 | 6 | First version and review | Future step |
 | 7 | Launch and ongoing updates | Future step |
 
@@ -112,7 +126,7 @@ Portability requirements (confirmed):
 - Keep complete source files, English/Chinese content, images, and other required assets in a user-controlled project/repository. GitHub remains the proposed repository service.
 - Make the initial public site deployable as standard static files on another compatible host. Keep any hosting-specific configuration or future server adapters separate from the main content and design.
 - Keep form and scheduling integrations separate and configurable, so replacing a provider does not require rebuilding the public site. Evaluate data export/import capabilities before choosing a future provider; transferring appointments or submissions may require additional work.
-- If the user chooses a custom domain, retain control of it and preserve public paths when changing hosts. Purchasing a domain remains optional and undecided.
+- Retain control of `ephemeralpsy.com` and preserve public paths when changing hosts. The user chose to transfer the existing registration to Cloudflare.
 - Document local setup, build commands, required configuration, and deployment steps, including an alternative compatible hosting path. Keep credentials out of tracked source files.
 
 Implementation recommendations, not yet selected:
@@ -131,7 +145,29 @@ Hosting findings from the earlier discussion:
 
 Cost approach: keep public hosting free for as long as it meets the site's needs. A provider-supplied address avoids domain registration costs; a custom domain offers a stable public address independent of the host. Budget for any future form/scheduling subscription separately. The hosting figures above were checked November 2, 2026; recheck terms and limits before setup.
 
-Decision: launch with direct contact, add forms/scheduling later, and design for website portability from the beginning are confirmed. Cloudflare hosting, Astro, the domain approach, and future form/scheduling providers remain recommendations or open choices.
+Existing domain and possible Squarespace exit (November 28, 2026):
+
+- The user reports owning `www.ephemeralpsy.com` and seeing an expired-account message on the old website, and asks about using the domain with the new site while leaving Squarespace.
+- A read-only lookup of the authoritative Verisign .com RDAP record on November 28 lists `ephemeralpsy.com` with registrar Squarespace Domains LLC and registry expiration July 5, 2027. The listed statuses are client delete prohibited and client transfer prohibited; no expired/redemption status is listed. These public records do not verify which user account controls the registration or its billing settings.
+- The reported message appears to concern the old website subscription. Domain registration and website hosting are separate: an active domain can remain registered at Squarespace while pointing to a website hosted elsewhere. Annual domain renewal remains necessary even if public website hosting is free.
+
+Registrar costs checked December 1, 2026 (USD before any applicable tax):
+
+- Keeping the existing registration at Squarespace costs $0 to connect the new site during the current term. Squarespace lists a standard `.com` at $20 per year. Confirm the renewal price for this domain in the account. [Squarespace domains FAQ](https://support.squarespace.com/hc/en-us/articles/205812208-Squarespace-domains-FAQ)
+- Cloudflare Registrar lists $11.17 to transfer a `.com` and $11.17 per year to renew. The transfer normally extends the existing term by one year. Cloudflare estimates about 30 minutes of active work and up to 10 days to finish. First activate Cloudflare DNS and verify any domain email records, then unlock the domain at Squarespace and authorize the transfer. [Cloudflare prices](https://pricing.registrar.cloudflare.com/?q=com) · [Transfer guide](https://developers.cloudflare.com/registrar/get-started/transfer-domain-to-cloudflare/)
+
+The user chose Cloudflare Registrar on December 1. The website can still move to another host. Moving authoritative DNS away from Cloudflare later would require a registrar transfer. [Cloudflare Registrar FAQ](https://developers.cloudflare.com/registrar/faq/)
+
+#### Transfer `ephemeralpsy.com` to Cloudflare
+
+The December 1 public registry check showed expiration on July 5, 2027, a transfer lock, four `googledomains.com` nameservers, and an unsigned DNS delegation. Account access and domain email use still need confirmation. [Verisign registry record](https://rdap.verisign.com/com/v1/domain/ephemeralpsy.com)
+
+1. Open `ephemeralpsy.com` in the [Squarespace Domains dashboard](https://account.squarespace.com/domains). Verify access to the registrant email inbox and save a copy of the existing DNS records. Identify any email service or forwarding attached to the domain.
+2. Add `ephemeralpsy.com` to a Cloudflare account on the Free plan. Compare the imported DNS records with the saved copy, including `www` and any mail or verification records. Add missing records. If DNSSEC is enabled, follow Cloudflare's instructions to disable it before switching nameservers.
+3. In Squarespace, replace the existing nameservers with the exact pair assigned in the Cloudflare dashboard. Wait for Cloudflare to show **Active** and test any existing domain email. [Squarespace nameserver instructions](https://support.squarespace.com/hc/en-us/articles/4404183898125-Review-change-or-reset-your-domain-s-nameservers)
+4. Unlock the domain at Squarespace and request the transfer code. Enter it directly in Cloudflare under **Transfer Domains**, review the price and authorize payment. After completion, verify the new expiration date and auto-renew settings. [Squarespace transfer instructions](https://support.squarespace.com/hc/en-us/articles/205812338-Transfer-a-domain-away-from-Squarespace) · [Cloudflare transfer guide](https://developers.cloudflare.com/registrar/get-started/transfer-domain-to-cloudflare/)
+
+The registrar decision is confirmed and the transfer is pending. Cloudflare Workers Static Assets remains the recommended host. The new site's preview and launch can proceed separately from the transfer.
 
 ### 6. First version and review
 
@@ -153,7 +189,7 @@ Decision: launch timing and update routine pending.
 
 ## Where to resume
 
-The user is currently discussing Point 5: economical hosting and adding forms/scheduling later. Website portability from the beginning is now confirmed. Hosting, framework, domain, and integration providers are still undecided. Continue with the remaining choices in this point, then return to the unresolved planning points. Discuss one topic at a time, record the user's answers, and do not reopen confirmed requirements unless the user changes them.
+The old website is archived locally. For reconstruction, start from the offline index above. For the pending Cloudflare registrar transfer, resume at step 1 and confirm access to the domain dashboard and registrant email, plus any domain email or forwarding in use. The signed-in website preview supplied the archive. Domain billing and transfer settings still need separate confirmation. The hosting product, framework, and future form or scheduling provider remain open.
 
 ## Hosting sources consulted during planning
 
@@ -167,3 +203,7 @@ The user is currently discussing Point 5: economical hosting and adding forms/sc
 - https://www.hhs.gov/hipaa/for-professionals/faq/may-a-hipaa-covered-entity-or-business-associate-use-cloud-service-to-store-or-process-ephi/index.html
 - https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
 - https://support.wix.com/en/article/what-premium-plans-does-wix-offer
+- https://rdap.verisign.com/com/v1/domain/ephemeralpsy.com
+- https://support.squarespace.com/hc/en-us/articles/205845348-What-to-do-with-your-domain-if-you-cancel-your-website
+- https://support.squarespace.com/hc/en-us/articles/215744668-Point-a-Squarespace-domain-to-another-site
+- https://support.squarespace.com/hc/en-us/articles/205812338-Transfer-a-domain-away-from-Squarespace

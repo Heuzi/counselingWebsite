@@ -1,0 +1,957 @@
+{
+  "label": "Home",
+  "frameURL": "https://star-blue-p26x.squarespace.com/home",
+  "embeds": [],
+  "fields": [],
+  "footerText": "诧寂の道心理诊所 Ephemeral Paths Therapy\n\n地址/LOCATION\n\nVirtual Offices in Mainland China \n\n& Alabama, U.S.A\n\n联系方式/CONTACT\n\n微信/WeChat： ephemeralpsy\n\n邮箱/email：kdeng@berry.edu",
+  "headerText": "SKIP TO CONTENT\nHome\nAbout\nServices\nContact\n马上预约",
+  "height": 3269,
+  "images": [
+    {
+      "box": {
+        "height": 320,
+        "width": 330,
+        "x": 785,
+        "y": 2
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+      "fit": "fill",
+      "height": null,
+      "name": "诧寂の道心理诊所 Ephemeral Paths Therapy",
+      "position": "50% 50%",
+      "url": "//images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+      "width": null,
+      "archiveFile": "assets/practice-logo.jpg"
+    },
+    {
+      "box": {
+        "height": 0,
+        "width": 0,
+        "x": 0,
+        "y": 0
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+      "fit": "fill",
+      "height": null,
+      "name": "诧寂の道心理诊所 Ephemeral Paths Therapy",
+      "position": "50% 50%",
+      "url": "//images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+      "width": null,
+      "archiveFile": "assets/practice-logo.jpg"
+    },
+    {
+      "box": {
+        "height": 770,
+        "width": 1744,
+        "x": 76,
+        "y": 324
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720353780422-5X711CUV6WNDY2MNW5Z7/image-asset.jpeg?format=2500w",
+      "fit": "cover",
+      "height": "1669",
+      "name": "",
+      "position": "50% 50%",
+      "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720353780422-5X711CUV6WNDY2MNW5Z7/image-asset.jpeg",
+      "width": "2500",
+      "archiveFile": "assets/home-02-image-asset.jpg"
+    },
+    {
+      "box": {
+        "height": 277,
+        "width": 277,
+        "x": 281,
+        "y": 1540
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/7dea3a66-4829-422f-8bdb-230a7ca603a8/Chair+.jpg?format=2500w",
+      "fit": "cover",
+      "height": "1406",
+      "name": "Placeholder",
+      "position": "50% 50%",
+      "url": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/7dea3a66-4829-422f-8bdb-230a7ca603a8/Chair+.jpg",
+      "width": "2500",
+      "archiveFile": "assets/home-03-chair.jpg"
+    },
+    {
+      "box": {
+        "height": 277,
+        "width": 277,
+        "x": 634,
+        "y": 1540
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/a5f53f79-f8ad-4ad3-941a-d9fcf0df2394/Sleek+Objects+2.jpg?format=2500w",
+      "fit": "cover",
+      "height": "1379",
+      "name": "Placeholder",
+      "position": "50% 50%",
+      "url": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/a5f53f79-f8ad-4ad3-941a-d9fcf0df2394/Sleek+Objects+2.jpg",
+      "width": "1838",
+      "archiveFile": "assets/home-04-sleek-objects-2.jpg"
+    },
+    {
+      "box": {
+        "height": 277,
+        "width": 277,
+        "x": 986,
+        "y": 1540
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/dd4048c8-95bb-43a9-b6fa-a8fe0d1c9ece/Light+Objects+1.jpg?format=2500w",
+      "fit": "cover",
+      "height": "1666",
+      "name": "Placeholder",
+      "position": "23.6264% 46.4058%",
+      "url": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/dd4048c8-95bb-43a9-b6fa-a8fe0d1c9ece/Light+Objects+1.jpg",
+      "width": "2500",
+      "archiveFile": "assets/home-05-light-objects-1.jpg"
+    },
+    {
+      "box": {
+        "height": 277,
+        "width": 277,
+        "x": 1339,
+        "y": 1540
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/19116ab1-4f67-4632-851b-8f0cf510b417/Sleek+Objects+1.jpg?format=2500w",
+      "fit": "cover",
+      "height": "1666",
+      "name": "Placeholder",
+      "position": "4.97835% 44.0055%",
+      "url": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/19116ab1-4f67-4632-851b-8f0cf510b417/Sleek+Objects+1.jpg",
+      "width": "2500",
+      "archiveFile": "assets/home-06-sleek-objects-1.jpg"
+    },
+    {
+      "box": {
+        "height": 829,
+        "width": 694,
+        "x": 249,
+        "y": 1981
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/19116ab1-4f67-4632-851b-8f0cf510b417/Sleek+Objects+1.jpg?format=2500w",
+      "fit": "cover",
+      "height": "1666",
+      "name": "Placeholder",
+      "position": "50% 50%",
+      "url": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/19116ab1-4f67-4632-851b-8f0cf510b417/Sleek+Objects+1.jpg",
+      "width": "2500",
+      "archiveFile": "assets/home-06-sleek-objects-1.jpg"
+    }
+  ],
+  "links": [
+    {
+      "href": "#page",
+      "text": "SKIP TO CONTENT"
+    },
+    {
+      "href": "/home",
+      "text": "Home"
+    },
+    {
+      "href": "/",
+      "text": "About"
+    },
+    {
+      "href": "/services",
+      "text": "Services"
+    },
+    {
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "href": "/",
+      "text": "诧寂の道心理诊所 Ephemeral Paths Therapy"
+    },
+    {
+      "href": "/contact",
+      "text": "马上预约"
+    },
+    {
+      "href": "/home",
+      "text": "Home"
+    },
+    {
+      "href": "/",
+      "text": "About"
+    },
+    {
+      "href": "/services",
+      "text": "Services"
+    },
+    {
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "href": "/",
+      "text": "诧寂の道心理诊所 Ephemeral Paths Therapy"
+    },
+    {
+      "href": "/contact",
+      "text": "马上预约"
+    },
+    {
+      "href": "/home",
+      "text": ""
+    },
+    {
+      "href": "/",
+      "text": ""
+    },
+    {
+      "href": "/services",
+      "text": ""
+    },
+    {
+      "href": "/contact",
+      "text": ""
+    },
+    {
+      "href": "/contact",
+      "text": ""
+    },
+    {
+      "href": "/contact",
+      "text": "BOOK CONSULTATION"
+    }
+  ],
+  "mainText": "Welcome to Ephemeral Paths Therapy 诧寂の道心理诊所\n欢迎来到我的心理疗愈空间\n\n邓阔博士，美国阿拉巴马州持执照咨询心理学家\n\n让我倾听你的困境\n让我提供专业建议\n让我陪伴你的成长\n让我帮你重塑平衡\n马上预约一次15分钟的免费电话讨论吧\n\n让我回答你的疑问，帮你了解我的心理治疗方式，看看我们的适配度。\n\nBOOK CONSULTATION",
+  "sections": [
+    {
+      "area": "main",
+      "blocks": [
+        {
+          "box": {
+            "height": 277,
+            "width": 1513,
+            "x": 76,
+            "y": 406
+          },
+          "text": "Welcome to Ephemeral Paths Therapy 诧寂の道心理诊所",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        }
+      ],
+      "box": {
+        "height": 1170,
+        "width": 1897,
+        "x": 0,
+        "y": 0
+      },
+      "classes": "page-section full-bleed-section layout-engine-section background-width--inset section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle has-background dark",
+      "runs": [
+        {
+          "box": {
+            "height": 154,
+            "width": 1513,
+            "x": 76,
+            "y": 406
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(250, 250, 250)",
+            "font": "gopher",
+            "lineHeight": "77.1936px",
+            "size": "74.8px",
+            "textAlign": "center",
+            "weight": "500"
+          },
+          "tag": "h1",
+          "text": "Welcome to Ephemeral Paths Therapy 诧寂の道心理诊所"
+        }
+      ],
+      "text": "Welcome to Ephemeral Paths Therapy 诧寂の道心理诊所",
+      "theme": "dark"
+    },
+    {
+      "area": "main",
+      "blocks": [
+        {
+          "box": {
+            "height": 153,
+            "width": 1282,
+            "x": 307,
+            "y": 1293
+          },
+          "text": "欢迎来到我的心理疗愈空间\n\n邓阔博士，美国阿拉巴马州持执照咨询心理学家",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 277,
+            "width": 342,
+            "x": 249,
+            "y": 1540
+          },
+          "text": "",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-image image-block"
+        },
+        {
+          "box": {
+            "height": 71,
+            "width": 342,
+            "x": 249,
+            "y": 1869
+          },
+          "text": "让我倾听你的困境",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 277,
+            "width": 342,
+            "x": 601,
+            "y": 1540
+          },
+          "text": "",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-image image-block"
+        },
+        {
+          "box": {
+            "height": 71,
+            "width": 342,
+            "x": 601,
+            "y": 1869
+          },
+          "text": "让我提供专业建议",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 277,
+            "width": 342,
+            "x": 954,
+            "y": 1540
+          },
+          "text": "",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-image image-block"
+        },
+        {
+          "box": {
+            "height": 71,
+            "width": 342,
+            "x": 954,
+            "y": 1869
+          },
+          "text": "让我陪伴你的成长",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 277,
+            "width": 342,
+            "x": 1307,
+            "y": 1540
+          },
+          "text": "",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-image image-block"
+        },
+        {
+          "box": {
+            "height": 71,
+            "width": 342,
+            "x": 1307,
+            "y": 1869
+          },
+          "text": "让我帮你重塑平衡",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        }
+      ],
+      "box": {
+        "height": 770,
+        "width": 1897,
+        "x": 0,
+        "y": 1170
+      },
+      "classes": "page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle light",
+      "runs": [
+        {
+          "box": {
+            "height": 77,
+            "width": 1282,
+            "x": 307,
+            "y": 1293
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "77.1936px",
+            "size": "74.8px",
+            "textAlign": "start",
+            "weight": "500"
+          },
+          "tag": "h1",
+          "text": "欢迎来到我的心理疗愈空间"
+        },
+        {
+          "box": {
+            "height": 31,
+            "width": 1282,
+            "x": 307,
+            "y": 1403
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "30.976px",
+            "size": "19.36px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "邓阔博士，美国阿拉巴马州持执照咨询心理学家"
+        },
+        {
+          "box": {
+            "height": 38,
+            "width": 342,
+            "x": 249,
+            "y": 1869
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "37.7856px",
+            "size": "32.8px",
+            "textAlign": "center",
+            "weight": "500"
+          },
+          "tag": "h4",
+          "text": "让我倾听你的困境"
+        },
+        {
+          "box": {
+            "height": 38,
+            "width": 342,
+            "x": 601,
+            "y": 1869
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "37.7856px",
+            "size": "32.8px",
+            "textAlign": "center",
+            "weight": "500"
+          },
+          "tag": "h4",
+          "text": "让我提供专业建议"
+        },
+        {
+          "box": {
+            "height": 38,
+            "width": 342,
+            "x": 954,
+            "y": 1869
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "37.7856px",
+            "size": "32.8px",
+            "textAlign": "start",
+            "weight": "500"
+          },
+          "tag": "h4",
+          "text": "让我陪伴你的成长"
+        },
+        {
+          "box": {
+            "height": 38,
+            "width": 342,
+            "x": 1307,
+            "y": 1869
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "37.7856px",
+            "size": "32.8px",
+            "textAlign": "center",
+            "weight": "500"
+          },
+          "tag": "h4",
+          "text": "让我帮你重塑平衡"
+        }
+      ],
+      "text": "欢迎来到我的心理疗愈空间\n\n邓阔博士，美国阿拉巴马州持执照咨询心理学家\n\n让我倾听你的困境\n让我提供专业建议\n让我陪伴你的成长\n让我帮你重塑平衡",
+      "theme": "light"
+    },
+    {
+      "area": "main",
+      "blocks": [
+        {
+          "box": {
+            "height": 153,
+            "width": 577,
+            "x": 1072,
+            "y": 2186
+          },
+          "text": "马上预约一次15分钟的免费电话讨论吧",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 112,
+            "width": 518,
+            "x": 1072,
+            "y": 2351
+          },
+          "text": "让我回答你的疑问，帮你了解我的心理治疗方式，看看我们的适配度。",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 89,
+            "width": 518,
+            "x": 1072,
+            "y": 2474
+          },
+          "text": "BOOK CONSULTATION",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-button button-block"
+        },
+        {
+          "box": {
+            "height": 829,
+            "width": 694,
+            "x": 249,
+            "y": 1981
+          },
+          "text": "",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-image image-block"
+        }
+      ],
+      "box": {
+        "height": 911,
+        "width": 1897,
+        "x": 0,
+        "y": 1940
+      },
+      "classes": "page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle bright",
+      "runs": [
+        {
+          "box": {
+            "height": 38,
+            "width": 577,
+            "x": 1072,
+            "y": 2244
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "font": "gopher",
+            "lineHeight": "37.7856px",
+            "size": "32.8px",
+            "textAlign": "start",
+            "weight": "500"
+          },
+          "tag": "h4",
+          "text": "马上预约一次15分钟的免费电话讨论吧"
+        },
+        {
+          "box": {
+            "height": 62,
+            "width": 518,
+            "x": 1072,
+            "y": 2351
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "font": "gopher",
+            "lineHeight": "30.976px",
+            "size": "19.36px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "让我回答你的疑问，帮你了解我的心理治疗方式，看看我们的适配度。"
+        }
+      ],
+      "text": "马上预约一次15分钟的免费电话讨论吧\n\n让我回答你的疑问，帮你了解我的心理治疗方式，看看我们的适配度。\n\nBOOK CONSULTATION",
+      "theme": "bright"
+    },
+    {
+      "area": "footer",
+      "blocks": [
+        {
+          "box": {
+            "height": 71,
+            "width": 1400,
+            "x": 249,
+            "y": 2933
+          },
+          "text": "诧寂の道心理诊所 Ephemeral Paths Therapy",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 153,
+            "width": 694,
+            "x": 249,
+            "y": 3056
+          },
+          "text": "地址/LOCATION\n\nVirtual Offices in Mainland China \n\n& Alabama, U.S.A",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 153,
+            "width": 694,
+            "x": 954,
+            "y": 3056
+          },
+          "text": "联系方式/CONTACT\n\n微信/WeChat： ephemeralpsy\n\n邮箱/email：kdeng@berry.edu",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        }
+      ],
+      "box": {
+        "height": 400,
+        "width": 1897,
+        "x": 0,
+        "y": 2851
+      },
+      "classes": "page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle light",
+      "runs": [
+        {
+          "box": {
+            "height": 55,
+            "width": 1400,
+            "x": 249,
+            "y": 2941
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "54.7584px",
+            "size": "49.6px",
+            "textAlign": "center",
+            "weight": "500"
+          },
+          "tag": "h2",
+          "text": "诧寂の道心理诊所 Ephemeral Paths Therapy"
+        },
+        {
+          "box": {
+            "height": 26,
+            "width": 694,
+            "x": 249,
+            "y": 3056
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "25.6px",
+            "size": "16px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "地址/LOCATION"
+        },
+        {
+          "box": {
+            "height": 39,
+            "width": 694,
+            "x": 249,
+            "y": 3098
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "39.04px",
+            "size": "24.4px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "Virtual Offices in Mainland China "
+        },
+        {
+          "box": {
+            "height": 39,
+            "width": 694,
+            "x": 249,
+            "y": 3153
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "39.04px",
+            "size": "24.4px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "& Alabama, U.S.A"
+        },
+        {
+          "box": {
+            "height": 26,
+            "width": 694,
+            "x": 954,
+            "y": 3056
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "25.6px",
+            "size": "16px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "联系方式/CONTACT"
+        },
+        {
+          "box": {
+            "height": 39,
+            "width": 694,
+            "x": 954,
+            "y": 3098
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "39.04px",
+            "size": "24.4px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "微信/WeChat： ephemeralpsy"
+        },
+        {
+          "box": {
+            "height": 39,
+            "width": 694,
+            "x": 954,
+            "y": 3153
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "39.04px",
+            "size": "24.4px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "邮箱/email：kdeng@berry.edu"
+        }
+      ],
+      "text": "诧寂の道心理诊所 Ephemeral Paths Therapy\n\n地址/LOCATION\n\nVirtual Offices in Mainland China \n\n& Alabama, U.S.A\n\n联系方式/CONTACT\n\n微信/WeChat： ephemeralpsy\n\n邮箱/email：kdeng@berry.edu",
+      "theme": "light"
+    }
+  ],
+  "title": "Home — 诧寂の道心理诊所 Ephemeral Paths Therapy",
+  "viewport": [
+    1897,
+    867
+  ],
+  "visualDetails": {
+    "accents": [
+      "gopher | 13.7056px | rgb(255, 255, 255) | rgb(181, 156, 202)",
+      "gopher | 19.36px | rgb(28, 28, 28) | rgba(0, 0, 0, 0)",
+      "gopher | 0px | rgb(28, 28, 28) | rgba(0, 0, 0, 0)",
+      "gopher | 52.02px | rgb(0, 0, 0) | rgba(0, 0, 0, 0)",
+      "gopher | 19.2px | rgb(255, 255, 255) | rgb(28, 28, 28)",
+      "gopher | 74.8px | rgb(250, 250, 250) | rgba(0, 0, 0, 0)",
+      "gopher | 74.8px | rgb(28, 28, 28) | rgba(0, 0, 0, 0)",
+      "gopher | 74.8px | rgb(181, 156, 202) | rgba(0, 0, 0, 0)",
+      "gopher | 19.36px | rgb(181, 156, 202) | rgba(0, 0, 0, 0)",
+      "gopher | 32.8px | rgb(0, 0, 0) | rgba(0, 0, 0, 0)",
+      "gopher | 32.8px | rgb(255, 255, 255) | rgba(0, 0, 0, 0)",
+      "gopher | 21.04px | rgb(181, 156, 202) | rgb(255, 255, 255)",
+      "gopher | 49.6px | rgb(28, 28, 28) | rgba(0, 0, 0, 0)",
+      "gopher | 16px | rgb(181, 156, 202) | rgba(0, 0, 0, 0)"
+    ],
+    "backgrounds": [],
+    "images": [
+      {
+        "alt": "诧寂の道心理诊所 Ephemeral Paths Therapy",
+        "box": {
+          "height": 320,
+          "width": 330,
+          "x": 785,
+          "y": 2
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "rendered": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+        "src": "//images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+        "archiveFile": "assets/practice-logo.jpg"
+      },
+      {
+        "alt": "诧寂の道心理诊所 Ephemeral Paths Therapy",
+        "box": {
+          "height": 0,
+          "width": 0,
+          "x": 0,
+          "y": 0
+        },
+        "fit": "fill",
+        "position": "50% 50%",
+        "rendered": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+        "src": "//images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+        "archiveFile": "assets/practice-logo.jpg"
+      },
+      {
+        "alt": "",
+        "box": {
+          "height": 770,
+          "width": 1744,
+          "x": 76,
+          "y": 324
+        },
+        "fit": "cover",
+        "position": "50% 50%",
+        "rendered": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720353780422-5X711CUV6WNDY2MNW5Z7/image-asset.jpeg?format=2500w",
+        "src": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720353780422-5X711CUV6WNDY2MNW5Z7/image-asset.jpeg",
+        "archiveFile": "assets/home-02-image-asset.jpg"
+      },
+      {
+        "alt": "Placeholder",
+        "box": {
+          "height": 277,
+          "width": 277,
+          "x": 281,
+          "y": 1540
+        },
+        "fit": "cover",
+        "position": "50% 50%",
+        "rendered": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/7dea3a66-4829-422f-8bdb-230a7ca603a8/Chair+.jpg?format=2500w",
+        "src": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/7dea3a66-4829-422f-8bdb-230a7ca603a8/Chair+.jpg",
+        "archiveFile": "assets/home-03-chair.jpg"
+      },
+      {
+        "alt": "Placeholder",
+        "box": {
+          "height": 277,
+          "width": 277,
+          "x": 634,
+          "y": 1540
+        },
+        "fit": "cover",
+        "position": "50% 50%",
+        "rendered": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/a5f53f79-f8ad-4ad3-941a-d9fcf0df2394/Sleek+Objects+2.jpg?format=2500w",
+        "src": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/a5f53f79-f8ad-4ad3-941a-d9fcf0df2394/Sleek+Objects+2.jpg",
+        "archiveFile": "assets/home-04-sleek-objects-2.jpg"
+      },
+      {
+        "alt": "Placeholder",
+        "box": {
+          "height": 277,
+          "width": 277,
+          "x": 986,
+          "y": 1540
+        },
+        "fit": "cover",
+        "position": "23.6264% 46.4058%",
+        "rendered": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/dd4048c8-95bb-43a9-b6fa-a8fe0d1c9ece/Light+Objects+1.jpg?format=2500w",
+        "src": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/dd4048c8-95bb-43a9-b6fa-a8fe0d1c9ece/Light+Objects+1.jpg",
+        "archiveFile": "assets/home-05-light-objects-1.jpg"
+      },
+      {
+        "alt": "Placeholder",
+        "box": {
+          "height": 277,
+          "width": 277,
+          "x": 1339,
+          "y": 1540
+        },
+        "fit": "cover",
+        "position": "4.97835% 44.0055%",
+        "rendered": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/19116ab1-4f67-4632-851b-8f0cf510b417/Sleek+Objects+1.jpg?format=2500w",
+        "src": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/19116ab1-4f67-4632-851b-8f0cf510b417/Sleek+Objects+1.jpg",
+        "archiveFile": "assets/home-06-sleek-objects-1.jpg"
+      },
+      {
+        "alt": "Placeholder",
+        "box": {
+          "height": 829,
+          "width": 694,
+          "x": 249,
+          "y": 1981
+        },
+        "fit": "cover",
+        "position": "50% 50%",
+        "rendered": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/19116ab1-4f67-4632-851b-8f0cf510b417/Sleek+Objects+1.jpg?format=2500w",
+        "src": "https://images.squarespace-cdn.com/content/v1/6581fd2d9a7c875e912e0907/19116ab1-4f67-4632-851b-8f0cf510b417/Sleek+Objects+1.jpg",
+        "archiveFile": "assets/home-06-sleek-objects-1.jpg"
+      }
+    ]
+  },
+  "path": "/home",
+  "richTextSections": [
+    {
+      "area": "main",
+      "blocks": [
+        {
+          "html": "<h1 style=\"text-align:center;white-space:pre-wrap;\"><span class=\"sqsrte-text-color--lightAccent\">Welcome to Ephemeral Paths Therapy </span>诧寂の道心理诊所</h1>"
+        }
+      ],
+      "section": 1
+    },
+    {
+      "area": "main",
+      "blocks": [
+        {
+          "html": "<h1 style=\"white-space:pre-wrap;\"><span class=\"sqsrte-text-color--accent\"><strong>欢迎来到我的心理疗愈空间</strong></span></h1>\n<p style=\"white-space:pre-wrap;\"><span class=\"sqsrte-text-color--accent\"><strong>邓阔博士，美国阿拉巴马州持执照咨询心理学家</strong></span></p>"
+        },
+        {
+          "html": "<h4 style=\"text-align:center;white-space:pre-wrap;\">让我倾听你的困境</h4>"
+        },
+        {
+          "html": "<h4 style=\"text-align:center;white-space:pre-wrap;\">让我提供专业建议</h4>"
+        },
+        {
+          "html": "<h4 style=\"white-space:pre-wrap;\">让我陪伴你的成长</h4>"
+        },
+        {
+          "html": "<h4 style=\"text-align:center;white-space:pre-wrap;\">让我帮你重塑平衡</h4>"
+        }
+      ],
+      "section": 2
+    },
+    {
+      "area": "main",
+      "blocks": [
+        {
+          "html": "<h4 style=\"white-space:pre-wrap;\"><strong>马上预约一次15分钟的免费电话讨论吧</strong></h4>"
+        },
+        {
+          "html": "<p style=\"white-space:pre-wrap;\">让我回答你的疑问，帮你了解我的心理治疗方式，看看我们的适配度。</p>"
+        }
+      ],
+      "section": 3
+    },
+    {
+      "area": "footer",
+      "blocks": [
+        {
+          "html": "<h2 style=\"text-align:center;white-space:pre-wrap;\">诧寂の道心理诊所 Ephemeral Paths Therapy</h2>"
+        },
+        {
+          "html": "<p class=\"sqsrte-small\" style=\"text-align:center;white-space:pre-wrap;\"><span class=\"sqsrte-text-color--accent\"><strong>地址/LOCATION</strong></span></p>\n<p class=\"sqsrte-large\" style=\"text-align:center;white-space:pre-wrap;\">Virtual Offices in Mainland China </p>\n<p class=\"sqsrte-large\" style=\"text-align:center;white-space:pre-wrap;\">&amp; Alabama, U.S.A</p>"
+        },
+        {
+          "html": "<p class=\"sqsrte-small\" style=\"text-align:center;white-space:pre-wrap;\"><span class=\"sqsrte-text-color--accent\"><strong>联系方式/CONTACT</strong></span></p>\n<p class=\"sqsrte-large\" style=\"text-align:center;white-space:pre-wrap;\">微信/WeChat： ephemeralpsy</p>\n<p class=\"sqsrte-large\" style=\"text-align:center;white-space:pre-wrap;\">邮箱/email：kdeng@berry.edu</p>"
+        }
+      ],
+      "section": 4
+    }
+  ],
+  "captureDate": "2026-12-08"
+}

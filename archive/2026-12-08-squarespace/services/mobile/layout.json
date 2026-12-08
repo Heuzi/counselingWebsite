@@ -1,0 +1,1307 @@
+{
+  "label": "services",
+  "path": "/services",
+  "clip": {
+    "x": 742,
+    "y": 0,
+    "width": 413,
+    "height": 867
+  },
+  "embeds": [],
+  "fields": [],
+  "footerText": "诧寂の道心理诊所 Ephemeral Paths Therapy\n\n地址/LOCATION\n\nVirtual Offices in Mainland China \n\n& Alabama, U.S.A\n\n联系方式/CONTACT\n\n微信/WeChat： ephemeralpsy\n\n邮箱/email：kdeng@berry.edu",
+  "headerText": "SKIP TO CONTENT\nOpen Menu",
+  "height": 7256,
+  "images": [
+    {
+      "box": {
+        "height": 0,
+        "width": 0,
+        "x": 0,
+        "y": 0
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+      "fit": "fill",
+      "height": null,
+      "name": "诧寂の道心理诊所 Ephemeral Paths Therapy",
+      "position": "50% 50%",
+      "url": "//images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+      "width": null,
+      "archiveFile": "assets/practice-logo.jpg"
+    },
+    {
+      "box": {
+        "height": 146,
+        "width": 150,
+        "x": 26,
+        "y": 26
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+      "fit": "fill",
+      "height": null,
+      "name": "诧寂の道心理诊所 Ephemeral Paths Therapy",
+      "position": "50% 50%",
+      "url": "//images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/182485d7-3dc6-45af-9915-de535531600b/Simple+version-07-03-24.jpg?format=1500w",
+      "width": null,
+      "archiveFile": "assets/practice-logo.jpg"
+    },
+    {
+      "box": {
+        "height": 339,
+        "width": 413,
+        "x": 0,
+        "y": 3206
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720313436446-D3UXIC3H3XIYN9X160FV/image-asset.jpeg?format=2500w",
+      "fit": "cover",
+      "height": "2500",
+      "name": "",
+      "position": "50% 50%",
+      "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720313436446-D3UXIC3H3XIYN9X160FV/image-asset.jpeg",
+      "width": "1667",
+      "archiveFile": "assets/services-01-image-asset.jpg"
+    },
+    {
+      "box": {
+        "height": 409,
+        "width": 362,
+        "x": 26,
+        "y": 3545
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720313777795-KDZH8V34Z0L9ENF5C8UY/image-asset.jpeg?format=500w",
+      "fit": "cover",
+      "height": "2000",
+      "name": "",
+      "position": "50% 50%",
+      "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720313777795-KDZH8V34Z0L9ENF5C8UY/image-asset.jpeg",
+      "width": "2500",
+      "archiveFile": "assets/services-02-image-asset.jpg"
+    },
+    {
+      "box": {
+        "height": 409,
+        "width": 362,
+        "x": 26,
+        "y": 4403
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720313954187-EJGOWMMZNIYDK9ZCLAAN/image-asset.jpeg?format=500w",
+      "fit": "cover",
+      "height": "2500",
+      "name": "",
+      "position": "50% 50%",
+      "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720313954187-EJGOWMMZNIYDK9ZCLAAN/image-asset.jpeg",
+      "width": "1667",
+      "archiveFile": "assets/services-03-image-asset.jpg"
+    },
+    {
+      "box": {
+        "height": 409,
+        "width": 362,
+        "x": 26,
+        "y": 5285
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720314339068-4FYO7DD2AOW2XFUCLHCB/image-asset.jpeg?format=500w",
+      "fit": "cover",
+      "height": "2500",
+      "name": "",
+      "position": "50% 50%",
+      "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720314339068-4FYO7DD2AOW2XFUCLHCB/image-asset.jpeg",
+      "width": "1570",
+      "archiveFile": "assets/services-04-image-asset.jpg"
+    },
+    {
+      "box": {
+        "height": 652,
+        "width": 413,
+        "x": 0,
+        "y": 6079
+      },
+      "displayUrl": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720314775976-8A6BMY4E96ECKP3PIQ40/image-asset.jpeg?format=2500w",
+      "fit": "cover",
+      "height": "1667",
+      "name": "",
+      "position": "50% 50%",
+      "url": "https://images.squarespace-cdn.com/content/v1/66875a5d505f8921d3fc9198/1720314775976-8A6BMY4E96ECKP3PIQ40/image-asset.jpeg",
+      "width": "2500",
+      "archiveFile": "assets/services-05-image-asset.jpg"
+    }
+  ],
+  "links": [
+    {
+      "href": "#page",
+      "text": "SKIP TO CONTENT"
+    },
+    {
+      "href": "/home",
+      "text": "Home"
+    },
+    {
+      "href": "/",
+      "text": "About"
+    },
+    {
+      "href": "/services",
+      "text": "Services"
+    },
+    {
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "href": "/",
+      "text": "诧寂の道心理诊所 Ephemeral Paths Therapy"
+    },
+    {
+      "href": "/contact",
+      "text": "马上预约"
+    },
+    {
+      "href": "/home",
+      "text": "Home"
+    },
+    {
+      "href": "/",
+      "text": "About"
+    },
+    {
+      "href": "/services",
+      "text": "Services"
+    },
+    {
+      "href": "/contact",
+      "text": "Contact"
+    },
+    {
+      "href": "/",
+      "text": "诧寂の道心理诊所 Ephemeral Paths Therapy"
+    },
+    {
+      "href": "/contact",
+      "text": "马上预约"
+    },
+    {
+      "href": "/home",
+      "text": ""
+    },
+    {
+      "href": "/",
+      "text": ""
+    },
+    {
+      "href": "/services",
+      "text": ""
+    },
+    {
+      "href": "/contact",
+      "text": ""
+    },
+    {
+      "href": "/contact",
+      "text": ""
+    },
+    {
+      "href": "/contact",
+      "text": "BOOK NOW"
+    },
+    {
+      "href": "/contact",
+      "text": "BOOK NOW"
+    },
+    {
+      "href": "/contact",
+      "text": "BOOK NOW"
+    },
+    {
+      "href": "/contact",
+      "text": "马上预约"
+    }
+  ],
+  "mainText": "Welcome to Ephemeral Paths Therapy！\n\n面向成年华人提供中文线上心理咨询服务。\n\n擅长领域包括：抑郁，焦虑，工作/学业压力，适应性障碍，亲密关系，饮食障碍，原生家庭，失眠，创伤，自尊/自卑，女性议题，性取向的探索，亲人去世的哀痛，留学和移民的压力等等。\n\n*鉴于远程咨询的局限性，我无法和高自杀风险的来访者工作。倘若您正在面临严重的心理压力，请及时去医院的精神科就诊，接受治疗。\n\n如有需要，请及时拨打中国内地全国24小时自杀干预公益热线：400-161-9995.\n\n你曾在深夜辗转反侧，无力面对黑夜的空洞吗？\n\n你曾置身闹市和人群，却感到无比孤单无助吗？\n\n你不知为何忙碌，无法从亲密关系里获取养分，也不知如何跟自己和解吗？\n\n你听到内心的呼喊，但疲累 失眠 暴食 自残 焦虑 浑浑噩噩？\n\n那与我开始一段心理和身体疗愈的旅程吧！无论你是希望重建身体的平衡，寻求生活工作的答案，还是渴求一段更幸福的感情，更和谐的原生家庭，我和我的疗愈空间在这里随时为你敞开。\n\n如何开始一段心理咨询？\n\n第一步/Step 1 免费电话讨论：判定双方适配度 \n\n如果你对我和我的心理咨询感兴趣，欢迎预约15分钟的免费电话讨论。你可以提出任何你保持的疑虑和问题，比如我的受训经历，我擅长的议题和人群，我的咨询风格，我常用的咨询理论。当我们判断对方是合适的，就可以预约下一次正式咨询。如果发现不适配，我会为你推荐别的咨询师和心理资源。\n\n预约请使用网站的预约页面；或者直接加我工作微信：ephemeralpsy\n\n第二步/Step 2 初次会谈: 全面心理信息的收集和判断\n\n初次会谈，不同于传统的心理咨询，我会问很多有针对性的问题，在有限时间里，尽可能全面了解你的诉求和心理健康状况以及背景。\n\n我会通过电子邮件发送一个线上视频的链接，同时该邮件还会包括我的HIPAA政策以及需签署并返回的同意书。服务提供时应支付咨询费用，因为是线上咨询，我们将商定一个及时支付的计划。\n\n我们将决定我是否是最适合您的疗愈提供者，如果是，我们将设定初步目标和治疗计划，包括持续的对话，直到您达到目标。\n\n第三步/Step 3 继续心理治疗: \n\n之后，我们按照你的个人需求来制定咨询的总时长和频率。我通常的建议是每两周一次，每次50分钟。特别情况下，也可以每周一次，每次50分钟。\n\n如果是伴侣咨询，我的建议是每两周一次，每次90分钟。\n\n愿你寻到内心本就在熊熊燃烧的生命之火，接纳世间的纷扰，享受内心的宁静和幸福\n个人心理咨询\n\n¥900/$125\n\n你焦虑彷徨，找不到人生的方向？你戴着伪装的面具，无法建立亲密关系，体会不到家庭的快乐？你伤害自己，通过酗酒 自残 暴食 等方式，来缓解情绪的洪流？\n\n让心理咨询助你重塑平衡！\n\nBOOK NOW\n伴侣心理咨询\n\n¥1200/$165\n\n不知从何时起，曾经的亲密无间被沉默无言代替？从人生的默契相伴互相鼓励，变成了一触即发的冲突和争吵？父母 孩子 财产 外界的评论，让你们进退两难？\n\n让心理咨询帮你们打破僵局！\n\nBOOK NOW\n临床督导服务\n\n¥1000/$125\n\n欢迎在寻找临床督导的同学联系我。\n\nBOOK NOW\n跟我联系，让我为你建立倾听的空间\n马上预约",
+  "sections": [
+    {
+      "area": "main",
+      "blocks": [
+        {
+          "box": {
+            "height": 707,
+            "width": 362,
+            "x": 26,
+            "y": 267
+          },
+          "text": "Welcome to Ephemeral Paths Therapy！\n\n面向成年华人提供中文线上心理咨询服务。\n\n擅长领域包括：抑郁，焦虑，工作/学业压力，适应性障碍，亲密关系，饮食障碍，原生家庭，失眠，创伤，自尊/自卑，女性议题，性取向的探索，亲人去世的哀痛，留学和移民的压力等等。\n\n*鉴于远程咨询的局限性，我无法和高自杀风险的来访者工作。倘若您正在面临严重的心理压力，请及时去医院的精神科就诊，接受治疗。\n\n如有需要，请及时拨打中国内地全国24小时自杀干预公益热线：400-161-9995.",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 740,
+            "width": 362,
+            "x": 26,
+            "y": 985
+          },
+          "text": "你曾在深夜辗转反侧，无力面对黑夜的空洞吗？\n\n你曾置身闹市和人群，却感到无比孤单无助吗？\n\n你不知为何忙碌，无法从亲密关系里获取养分，也不知如何跟自己和解吗？\n\n你听到内心的呼喊，但疲累 失眠 暴食 自残 焦虑 浑浑噩噩？\n\n那与我开始一段心理和身体疗愈的旅程吧！无论你是希望重建身体的平衡，寻求生活工作的答案，还是渴求一段更幸福的感情，更和谐的原生家庭，我和我的疗愈空间在这里随时为你敞开。",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        }
+      ],
+      "box": {
+        "height": 1760,
+        "width": 413,
+        "x": 0,
+        "y": 0
+      },
+      "classes": "page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle light",
+      "runs": [
+        {
+          "box": {
+            "height": 122,
+            "width": 362,
+            "x": 26,
+            "y": 267
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "40.636px",
+            "size": "36.808px",
+            "textAlign": "start",
+            "weight": "500"
+          },
+          "tag": "h2",
+          "text": "Welcome to Ephemeral Paths Therapy！"
+        },
+        {
+          "box": {
+            "height": 68,
+            "width": 362,
+            "x": 26,
+            "y": 421
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "33.9232px",
+            "size": "21.202px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "面向成年华人提供中文线上心理咨询服务。"
+        },
+        {
+          "box": {
+            "height": 170,
+            "width": 362,
+            "x": 26,
+            "y": 505
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "33.9232px",
+            "size": "21.202px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "擅长领域包括：抑郁，焦虑，工作/学业压力，适应性障碍，亲密关系，饮食障碍，原生家庭，失眠，创伤，自尊/自卑，女性议题，性取向的探索，亲人去世的哀痛，留学和移民的压力等等。"
+        },
+        {
+          "box": {
+            "height": 77,
+            "width": 362,
+            "x": 26,
+            "y": 691
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "25.6px",
+            "size": "16px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "*鉴于远程咨询的局限性，我无法和高自杀风险的来访者工作。倘若您正在面临严重的心理压力，请及时去医院的精神科就诊，接受治疗。"
+        },
+        {
+          "box": {
+            "height": 51,
+            "width": 362,
+            "x": 26,
+            "y": 783
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "25.6px",
+            "size": "16px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "如有需要，请及时拨打中国内地全国24小时自杀干预公益热线：400-161-9995."
+        },
+        {
+          "box": {
+            "height": 58,
+            "width": 362,
+            "x": 26,
+            "y": 1030
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "你曾在深夜辗转反侧，无力面对黑夜的空洞吗？"
+        },
+        {
+          "box": {
+            "height": 58,
+            "width": 362,
+            "x": 26,
+            "y": 1104
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "你曾置身闹市和人群，却感到无比孤单无助吗？"
+        },
+        {
+          "box": {
+            "height": 58,
+            "width": 362,
+            "x": 26,
+            "y": 1178
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "你不知为何忙碌，无法从亲密关系里获取养分，也不知如何跟自己和解吗？"
+        },
+        {
+          "box": {
+            "height": 58,
+            "width": 362,
+            "x": 26,
+            "y": 1252
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "你听到内心的呼喊，但疲累 失眠 暴食 自残 焦虑 浑浑噩噩？"
+        },
+        {
+          "box": {
+            "height": 170,
+            "width": 362,
+            "x": 26,
+            "y": 1326
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "33.9232px",
+            "size": "21.202px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "那与我开始一段心理和身体疗愈的旅程吧！无论你是希望重建身体的平衡，寻求生活工作的答案，还是渴求一段更幸福的感情，更和谐的原生家庭，我和我的疗愈空间在这里随时为你敞开。"
+        }
+      ],
+      "text": "Welcome to Ephemeral Paths Therapy！\n\n面向成年华人提供中文线上心理咨询服务。\n\n擅长领域包括：抑郁，焦虑，工作/学业压力，适应性障碍，亲密关系，饮食障碍，原生家庭，失眠，创伤，自尊/自卑，女性议题，性取向的探索，亲人去世的哀痛，留学和移民的压力等等。\n\n*鉴于远程咨询的局限性，我无法和高自杀风险的来访者工作。倘若您正在面临严重的心理压力，请及时去医院的精神科就诊，接受治疗。\n\n如有需要，请及时拨打中国内地全国24小时自杀干预公益热线：400-161-9995.\n\n你曾在深夜辗转反侧，无力面对黑夜的空洞吗？\n\n你曾置身闹市和人群，却感到无比孤单无助吗？\n\n你不知为何忙碌，无法从亲密关系里获取养分，也不知如何跟自己和解吗？\n\n你听到内心的呼喊，但疲累 失眠 暴食 自残 焦虑 浑浑噩噩？\n\n那与我开始一段心理和身体疗愈的旅程吧！无论你是希望重建身体的平衡，寻求生活工作的答案，还是渴求一段更幸福的感情，更和谐的原生家庭，我和我的疗愈空间在这里随时为你敞开。",
+      "theme": "light"
+    },
+    {
+      "area": "main",
+      "blocks": [
+        {
+          "box": {
+            "height": 94,
+            "width": 269,
+            "x": 26,
+            "y": 1795
+          },
+          "text": "如何开始一段心理咨询？",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 1260,
+            "width": 362,
+            "x": 26,
+            "y": 1900
+          },
+          "text": "第一步/Step 1 免费电话讨论：判定双方适配度 \n\n如果你对我和我的心理咨询感兴趣，欢迎预约15分钟的免费电话讨论。你可以提出任何你保持的疑虑和问题，比如我的受训经历，我擅长的议题和人群，我的咨询风格，我常用的咨询理论。当我们判断对方是合适的，就可以预约下一次正式咨询。如果发现不适配，我会为你推荐别的咨询师和心理资源。\n\n预约请使用网站的预约页面；或者直接加我工作微信：ephemeralpsy\n\n第二步/Step 2 初次会谈: 全面心理信息的收集和判断\n\n初次会谈，不同于传统的心理咨询，我会问很多有针对性的问题，在有限时间里，尽可能全面了解你的诉求和心理健康状况以及背景。\n\n我会通过电子邮件发送一个线上视频的链接，同时该邮件还会包括我的HIPAA政策以及需签署并返回的同意书。服务提供时应支付咨询费用，因为是线上咨询，我们将商定一个及时支付的计划。\n\n我们将决定我是否是最适合您的疗愈提供者，如果是，我们将设定初步目标和治疗计划，包括持续的对话，直到您达到目标。\n\n第三步/Step 3 继续心理治疗: \n\n之后，我们按照你的个人需求来制定咨询的总时长和频率。我通常的建议是每两周一次，每次50分钟。特别情况下，也可以每周一次，每次50分钟。\n\n如果是伴侣咨询，我的建议是每两周一次，每次90分钟。\n\n愿你寻到内心本就在熊熊燃烧的生命之火，接纳世间的纷扰，享受内心的宁静和幸福",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 339,
+            "width": 413,
+            "x": 0,
+            "y": 3206
+          },
+          "text": "",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-image image-block"
+        }
+      ],
+      "box": {
+        "height": 1785,
+        "width": 413,
+        "x": 0,
+        "y": 1760
+      },
+      "classes": "page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle white",
+      "runs": [
+        {
+          "box": {
+            "height": 63,
+            "width": 269,
+            "x": 26,
+            "y": 1795
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "30.4174px",
+            "size": "26.404px",
+            "textAlign": "start",
+            "weight": "500"
+          },
+          "tag": "h4",
+          "text": "如何开始一段心理咨询？"
+        },
+        {
+          "box": {
+            "height": 58,
+            "width": 362,
+            "x": 26,
+            "y": 1900
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "第一步/Step 1 免费电话讨论：判定双方适配度 "
+        },
+        {
+          "box": {
+            "height": 202,
+            "width": 362,
+            "x": 26,
+            "y": 1974
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "如果你对我和我的心理咨询感兴趣，欢迎预约15分钟的免费电话讨论。你可以提出任何你保持的疑虑和问题，比如我的受训经历，我擅长的议题和人群，我的咨询风格，我常用的咨询理论。当我们判断对方是合适的，就可以预约下一次正式咨询。如果发现不适配，我会为你推荐别的咨询师和心理资源。"
+        },
+        {
+          "box": {
+            "height": 58,
+            "width": 362,
+            "x": 26,
+            "y": 2192
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "预约请使用网站的预约页面；或者直接加我工作微信：ephemeralpsy"
+        },
+        {
+          "box": {
+            "height": 58,
+            "width": 362,
+            "x": 26,
+            "y": 2266
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "第二步/Step 2 初次会谈: 全面心理信息的收集和判断"
+        },
+        {
+          "box": {
+            "height": 87,
+            "width": 362,
+            "x": 26,
+            "y": 2340
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "初次会谈，不同于传统的心理咨询，我会问很多有针对性的问题，在有限时间里，尽可能全面了解你的诉求和心理健康状况以及背景。"
+        },
+        {
+          "box": {
+            "height": 145,
+            "width": 362,
+            "x": 26,
+            "y": 2443
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "我会通过电子邮件发送一个线上视频的链接，同时该邮件还会包括我的HIPAA政策以及需签署并返回的同意书。服务提供时应支付咨询费用，因为是线上咨询，我们将商定一个及时支付的计划。"
+        },
+        {
+          "box": {
+            "height": 87,
+            "width": 362,
+            "x": 26,
+            "y": 2603
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "我们将决定我是否是最适合您的疗愈提供者，如果是，我们将设定初步目标和治疗计划，包括持续的对话，直到您达到目标。"
+        },
+        {
+          "box": {
+            "height": 29,
+            "width": 362,
+            "x": 26,
+            "y": 2706
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "第三步/Step 3 继续心理治疗: "
+        },
+        {
+          "box": {
+            "height": 116,
+            "width": 362,
+            "x": 26,
+            "y": 2751
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "之后，我们按照你的个人需求来制定咨询的总时长和频率。我通常的建议是每两周一次，每次50分钟。特别情况下，也可以每周一次，每次50分钟。"
+        },
+        {
+          "box": {
+            "height": 58,
+            "width": 362,
+            "x": 26,
+            "y": 2883
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "如果是伴侣咨询，我的建议是每两周一次，每次90分钟。"
+        },
+        {
+          "box": {
+            "height": 143,
+            "width": 362,
+            "x": 26,
+            "y": 3017
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "35.6516px",
+            "size": "31.606px",
+            "textAlign": "start",
+            "weight": "500"
+          },
+          "tag": "h3",
+          "text": "愿你寻到内心本就在熊熊燃烧的生命之火，接纳世间的纷扰，享受内心的宁静和幸福"
+        }
+      ],
+      "text": "如何开始一段心理咨询？\n\n第一步/Step 1 免费电话讨论：判定双方适配度 \n\n如果你对我和我的心理咨询感兴趣，欢迎预约15分钟的免费电话讨论。你可以提出任何你保持的疑虑和问题，比如我的受训经历，我擅长的议题和人群，我的咨询风格，我常用的咨询理论。当我们判断对方是合适的，就可以预约下一次正式咨询。如果发现不适配，我会为你推荐别的咨询师和心理资源。\n\n预约请使用网站的预约页面；或者直接加我工作微信：ephemeralpsy\n\n第二步/Step 2 初次会谈: 全面心理信息的收集和判断\n\n初次会谈，不同于传统的心理咨询，我会问很多有针对性的问题，在有限时间里，尽可能全面了解你的诉求和心理健康状况以及背景。\n\n我会通过电子邮件发送一个线上视频的链接，同时该邮件还会包括我的HIPAA政策以及需签署并返回的同意书。服务提供时应支付咨询费用，因为是线上咨询，我们将商定一个及时支付的计划。\n\n我们将决定我是否是最适合您的疗愈提供者，如果是，我们将设定初步目标和治疗计划，包括持续的对话，直到您达到目标。\n\n第三步/Step 3 继续心理治疗: \n\n之后，我们按照你的个人需求来制定咨询的总时长和频率。我通常的建议是每两周一次，每次50分钟。特别情况下，也可以每周一次，每次50分钟。\n\n如果是伴侣咨询，我的建议是每两周一次，每次90分钟。\n\n愿你寻到内心本就在熊熊燃烧的生命之火，接纳世间的纷扰，享受内心的宁静和幸福",
+      "theme": "white"
+    },
+    {
+      "area": "main",
+      "blocks": [
+        {
+          "box": {
+            "height": 409,
+            "width": 362,
+            "x": 26,
+            "y": 3545
+          },
+          "text": "",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-image image-block"
+        },
+        {
+          "box": {
+            "height": 59,
+            "width": 362,
+            "x": 26,
+            "y": 3965
+          },
+          "text": "个人心理咨询",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 206,
+            "width": 362,
+            "x": 26,
+            "y": 4035
+          },
+          "text": "¥900/$125\n\n你焦虑彷徨，找不到人生的方向？你戴着伪装的面具，无法建立亲密关系，体会不到家庭的快乐？你伤害自己，通过酗酒 自残 暴食 等方式，来缓解情绪的洪流？\n\n让心理咨询助你重塑平衡！",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 71,
+            "width": 362,
+            "x": 26,
+            "y": 4252
+          },
+          "text": "BOOK NOW",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-button button-block"
+        },
+        {
+          "box": {
+            "height": 409,
+            "width": 362,
+            "x": 26,
+            "y": 4403
+          },
+          "text": "",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-image image-block"
+        },
+        {
+          "box": {
+            "height": 59,
+            "width": 362,
+            "x": 26,
+            "y": 4823
+          },
+          "text": "伴侣心理咨询",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 206,
+            "width": 362,
+            "x": 26,
+            "y": 4893
+          },
+          "text": "¥1200/$165\n\n不知从何时起，曾经的亲密无间被沉默无言代替？从人生的默契相伴互相鼓励，变成了一触即发的冲突和争吵？父母 孩子 财产 外界的评论，让你们进退两难？\n\n让心理咨询帮你们打破僵局！",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 94,
+            "width": 175,
+            "x": 26,
+            "y": 5110
+          },
+          "text": "BOOK NOW",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-button button-block"
+        },
+        {
+          "box": {
+            "height": 409,
+            "width": 362,
+            "x": 26,
+            "y": 5285
+          },
+          "text": "",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-image image-block"
+        },
+        {
+          "box": {
+            "height": 59,
+            "width": 362,
+            "x": 26,
+            "y": 5705
+          },
+          "text": "临床督导服务",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 129,
+            "width": 362,
+            "x": 26,
+            "y": 5775
+          },
+          "text": "¥1000/$125\n\n欢迎在寻找临床督导的同学联系我。",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 94,
+            "width": 175,
+            "x": 26,
+            "y": 5915
+          },
+          "text": "BOOK NOW",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-button button-block"
+        }
+      ],
+      "box": {
+        "height": 2534,
+        "width": 413,
+        "x": 0,
+        "y": 3545
+      },
+      "classes": "page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle light",
+      "runs": [
+        {
+          "box": {
+            "height": 36,
+            "width": 362,
+            "x": 26,
+            "y": 3988
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "35.6516px",
+            "size": "31.606px",
+            "textAlign": "start",
+            "weight": "500"
+          },
+          "tag": "h3",
+          "text": "个人心理咨询"
+        },
+        {
+          "box": {
+            "height": 29,
+            "width": 362,
+            "x": 26,
+            "y": 4035
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "¥900/$125"
+        },
+        {
+          "box": {
+            "height": 116,
+            "width": 362,
+            "x": 26,
+            "y": 4080
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "你焦虑彷徨，找不到人生的方向？你戴着伪装的面具，无法建立亲密关系，体会不到家庭的快乐？你伤害自己，通过酗酒 自残 暴食 等方式，来缓解情绪的洪流？"
+        },
+        {
+          "box": {
+            "height": 29,
+            "width": 362,
+            "x": 26,
+            "y": 4212
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "让心理咨询助你重塑平衡！"
+        },
+        {
+          "box": {
+            "height": 36,
+            "width": 362,
+            "x": 26,
+            "y": 4847
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "35.6516px",
+            "size": "31.606px",
+            "textAlign": "start",
+            "weight": "500"
+          },
+          "tag": "h3",
+          "text": "伴侣心理咨询"
+        },
+        {
+          "box": {
+            "height": 29,
+            "width": 362,
+            "x": 26,
+            "y": 4893
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "¥1200/$165"
+        },
+        {
+          "box": {
+            "height": 116,
+            "width": 362,
+            "x": 26,
+            "y": 4938
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "不知从何时起，曾经的亲密无间被沉默无言代替？从人生的默契相伴互相鼓励，变成了一触即发的冲突和争吵？父母 孩子 财产 外界的评论，让你们进退两难？"
+        },
+        {
+          "box": {
+            "height": 29,
+            "width": 362,
+            "x": 26,
+            "y": 5070
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "让心理咨询帮你们打破僵局！"
+        },
+        {
+          "box": {
+            "height": 36,
+            "width": 362,
+            "x": 26,
+            "y": 5728
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "35.6516px",
+            "size": "31.606px",
+            "textAlign": "start",
+            "weight": "500"
+          },
+          "tag": "h3",
+          "text": "临床督导服务"
+        },
+        {
+          "box": {
+            "height": 29,
+            "width": 362,
+            "x": 26,
+            "y": 5775
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "¥1000/$125"
+        },
+        {
+          "box": {
+            "height": 29,
+            "width": 362,
+            "x": 26,
+            "y": 5820
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "28.9293px",
+            "size": "18.0808px",
+            "textAlign": "start",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "欢迎在寻找临床督导的同学联系我。"
+        }
+      ],
+      "text": "个人心理咨询\n\n¥900/$125\n\n你焦虑彷徨，找不到人生的方向？你戴着伪装的面具，无法建立亲密关系，体会不到家庭的快乐？你伤害自己，通过酗酒 自残 暴食 等方式，来缓解情绪的洪流？\n\n让心理咨询助你重塑平衡！\n\nBOOK NOW\n伴侣心理咨询\n\n¥1200/$165\n\n不知从何时起，曾经的亲密无间被沉默无言代替？从人生的默契相伴互相鼓励，变成了一触即发的冲突和争吵？父母 孩子 财产 外界的评论，让你们进退两难？\n\n让心理咨询帮你们打破僵局！\n\nBOOK NOW\n临床督导服务\n\n¥1000/$125\n\n欢迎在寻找临床督导的同学联系我。\n\nBOOK NOW",
+      "theme": "light"
+    },
+    {
+      "area": "main",
+      "blocks": [
+        {
+          "box": {
+            "height": 162,
+            "width": 362,
+            "x": 26,
+            "y": 6289
+          },
+          "text": "跟我联系，让我为你建立倾听的空间",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 94,
+            "width": 362,
+            "x": 26,
+            "y": 6462
+          },
+          "text": "马上预约",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-button button-block"
+        }
+      ],
+      "box": {
+        "height": 652,
+        "width": 413,
+        "x": 0,
+        "y": 6079
+      },
+      "classes": "page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle has-background dark",
+      "runs": [
+        {
+          "box": {
+            "height": 162,
+            "width": 362,
+            "x": 26,
+            "y": 6289
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(250, 250, 250)",
+            "font": "gopher",
+            "lineHeight": "54.0913px",
+            "size": "52.414px",
+            "textAlign": "center",
+            "weight": "500"
+          },
+          "tag": "h1",
+          "text": "跟我联系，让我为你建立倾听的空间"
+        }
+      ],
+      "text": "跟我联系，让我为你建立倾听的空间\n马上预约",
+      "theme": "dark"
+    },
+    {
+      "area": "footer",
+      "blocks": [
+        {
+          "box": {
+            "height": 122,
+            "width": 362,
+            "x": 26,
+            "y": 6766
+          },
+          "text": "诧寂の道心理诊所 Ephemeral Paths Therapy",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 129,
+            "width": 362,
+            "x": 26,
+            "y": 6934
+          },
+          "text": "地址/LOCATION\n\nVirtual Offices in Mainland China \n\n& Alabama, U.S.A",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        },
+        {
+          "box": {
+            "height": 129,
+            "width": 362,
+            "x": 26,
+            "y": 7074
+          },
+          "text": "联系方式/CONTACT\n\n微信/WeChat： ephemeralpsy\n\n邮箱/email：kdeng@berry.edu",
+          "type": "sqs-block website-component-block sqs-block-website-component sqs-block-html html-block"
+        }
+      ],
+      "box": {
+        "height": 507,
+        "width": 413,
+        "x": 0,
+        "y": 6731
+      },
+      "classes": "page-section full-bleed-section layout-engine-section background-width--full-bleed section-height--custom content-width--wide horizontal-alignment--center vertical-alignment--middle light",
+      "runs": [
+        {
+          "box": {
+            "height": 122,
+            "width": 362,
+            "x": 26,
+            "y": 6766
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "40.636px",
+            "size": "36.808px",
+            "textAlign": "center",
+            "weight": "500"
+          },
+          "tag": "h2",
+          "text": "诧寂の道心理诊所 Ephemeral Paths Therapy"
+        },
+        {
+          "box": {
+            "height": 26,
+            "width": 362,
+            "x": 26,
+            "y": 6934
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "25.6px",
+            "size": "16px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "地址/LOCATION"
+        },
+        {
+          "box": {
+            "height": 34,
+            "width": 362,
+            "x": 26,
+            "y": 6976
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "33.9232px",
+            "size": "21.202px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "Virtual Offices in Mainland China "
+        },
+        {
+          "box": {
+            "height": 34,
+            "width": 362,
+            "x": 26,
+            "y": 7025
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "33.9232px",
+            "size": "21.202px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "& Alabama, U.S.A"
+        },
+        {
+          "box": {
+            "height": 26,
+            "width": 362,
+            "x": 26,
+            "y": 7074
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(28, 28, 28)",
+            "font": "gopher",
+            "lineHeight": "25.6px",
+            "size": "16px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "联系方式/CONTACT"
+        },
+        {
+          "box": {
+            "height": 34,
+            "width": 362,
+            "x": 26,
+            "y": 7116
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "33.9232px",
+            "size": "21.202px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "微信/WeChat： ephemeralpsy"
+        },
+        {
+          "box": {
+            "height": 34,
+            "width": 362,
+            "x": 26,
+            "y": 7165
+          },
+          "style": {
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)",
+            "font": "gopher",
+            "lineHeight": "33.9232px",
+            "size": "21.202px",
+            "textAlign": "center",
+            "weight": "400"
+          },
+          "tag": "p",
+          "text": "邮箱/email：kdeng@berry.edu"
+        }
+      ],
+      "text": "诧寂の道心理诊所 Ephemeral Paths Therapy\n\n地址/LOCATION\n\nVirtual Offices in Mainland China \n\n& Alabama, U.S.A\n\n联系方式/CONTACT\n\n微信/WeChat： ephemeralpsy\n\n邮箱/email：kdeng@berry.edu",
+      "theme": "light"
+    }
+  ],
+  "title": "Services — 诧寂の道心理诊所 Ephemeral Paths Therapy",
+  "viewport": [
+    413,
+    867
+  ],
+  "captureDate": "2026-12-08"
+}

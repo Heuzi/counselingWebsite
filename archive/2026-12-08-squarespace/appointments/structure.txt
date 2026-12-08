@@ -1,0 +1,41 @@
+﻿- banner:
+  - link "Skip to Content":
+    - /url: "#page"
+  - navigation:
+    - link "Home":
+      - /url: /home
+    - link "About":
+      - /url: /
+    - link "Services":
+      - /url: /services
+    - link "Contact":
+      - /url: /contact
+  - link "诧寂の道心理诊所 Ephemeral Paths Therapy":
+    - /url: /
+    - img "诧寂の道心理诊所 Ephemeral Paths Therapy"
+  - link "马上预约":
+    - /url: /contact
+- main:
+  - article:
+    - heading "预约心理咨询" [level=1]
+    - paragraph: Welcome, dear visitors, to our sanctuary of healing and growth. Allow me to guide you on your journey towards a brighter tomorrow.
+    - paragraph
+    - paragraph
+    - iframe:
+      - heading "Acuity Scheduling trial has expired" [level=1]
+      - paragraph: To enable bookings, subscribe to an Acuity plan.
+      - link "Subscribe":
+        - /url: https://secure.acuityscheduling.com/oauth2/squarespace-standalone
+      - link "Powered By Acuity Scheduling":
+        - /url: https://www.acuityscheduling.com/?utm_campaign=acuity&utm_medium=referral&utm_source=scheduling
+        - img "Powered By Acuity Scheduling"
+- contentinfo:
+  - heading "诧寂の道心理诊所 Ephemeral Paths Therapy" [level=2]
+  - paragraph:
+    - strong: 地址/LOCATION
+  - paragraph: Virtual Offices in Mainland China
+  - paragraph: "& Alabama, U.S.A"
+  - paragraph:
+    - strong: 联系方式/CONTACT
+  - paragraph: 微信/WeChat： ephemeralpsy
+  - paragraph: 邮箱/email：kdeng@berry.edu
