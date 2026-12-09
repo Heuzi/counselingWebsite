@@ -1,0 +1,4 @@
+"Group","Type","Name","Priority","TTL","Data"
+"Squarespace Defaults","A","@","N/A","4 hrs","198.185.159.144"
+"Squarespace Defaults","CNAME","www","N/A","4 hrs","ext-sq.squarespace.com"
+"Squarespace Domain Connect","CNAME","_domainconnect","N/A","1 hr","_domainconnect.domains.squarespace.com"

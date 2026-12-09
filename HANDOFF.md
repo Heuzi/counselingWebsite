@@ -1,6 +1,6 @@
 # Counseling and Psychology Research Website: Strategic Plan
 
-Last updated: December 8, 2026.
+Last updated: December 9, 2026.
 Workspace: `D:\counselingWebsite`.
 
 ## Goal and current status
@@ -189,7 +189,15 @@ Decision: launch timing and update routine pending.
 
 ## Where to resume
 
-The old website is archived locally. For reconstruction, start from the offline index above. For the pending Cloudflare registrar transfer, resume at step 1 and confirm access to the domain dashboard and registrant email, plus any domain email or forwarding in use. The signed-in website preview supplied the archive. Domain billing and transfer settings still need separate confirmation. The hosting product, framework, and future form or scheduling provider remain open.
+The old website is archived locally. For reconstruction, start from the offline index above. On December 9 the signed-in Squarespace Domains dashboard showed the domain as active, expiration July 5, 2027, and auto-renew enabled. All three records shown in DNS Settings were saved in the [DNS backup](domain-transfer/2026-12-09/dns-records.csv). Squarespace showed no custom records, MX records, or email forwarding rules. The owner confirmed access to the registrant's Berry email address.
+
+On December 9 all three records were saved as **DNS only** in Cloudflare and verified on the **Review your DNS records** screen. Their names, types, and destinations match the Squarespace backup. Cloudflare shows TTL **Auto** for each.
+
+On December 9, 2026, after email verification, Squarespace confirmed **Nameservers updated** at 2:57 PM. Its Domain Nameservers screen listed only `kyree.ns.cloudflare.com` and `stephane.ns.cloudflare.com`, the pair Cloudflare assigned to `ephemeralpsy.com`. These replaced the four `googledomains.com` nameservers. DNSSEC was off before the change.
+
+Cloudflare DNS is **active** for `ephemeralpsy.com`. After initially reporting that nameserver propagation was pending, the domain overview displayed **Your domain is now protected by Cloudflare** on December 9, 2026.
+
+The next step is to unlock the domain in Squarespace and select **Request transfer code**. Squarespace then emails the registrant, who enters the code directly in Cloudflare. The registrar transfer is pending. [Squarespace transfer instructions](https://support.squarespace.com/hc/en-us/articles/205812338-Transfer-a-domain-away-from-Squarespace) · [Cloudflare transfer guide](https://developers.cloudflare.com/registrar/get-started/transfer-domain-to-cloudflare/)
 
 ## Hosting sources consulted during planning
 
